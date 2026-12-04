@@ -1,6 +1,10 @@
 # MIS481_Final_Project
 https://phorealsd.com/
 
+Pho Real (https://phorealsd.com/) has several issues with its current website. The navigation links keep users on the same page and merely scroll to different sections, making navigation less effective. In addition, all website information appears on a single, lengthy page, requiring users to scroll through substantial content to locate the menu, gallery, or restaurant information. The menu is also overly condensed and contains numerous categories and items, making it difficult to read and navigate. The redesign proposal recommends revising the website’s navigation bar to direct visitors to separate pages, such as Home, About, Menu, Gallery, and Contact, each featuring an “Order Online” link. The Menu page would include a secondary navigation bar for individual categories, helping visitors find specific food types without scrolling through the entire menu.
+
+
+
 MIS 481 – Project 2
 
 Local Business Website Redesign
