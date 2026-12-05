@@ -3,6 +3,16 @@ https://phorealsd.com/
 
 Pho Real (https://phorealsd.com/) has several issues with its current website. The navigation links keep users on the same page and merely scroll to different sections, making navigation less effective. In addition, all website information appears on a single, lengthy page, requiring users to scroll through substantial content to locate the menu, gallery, or restaurant information. The menu is also overly condensed and contains numerous categories and items, making it difficult to read and navigate. The redesign proposal recommends revising the website’s navigation bar to direct visitors to separate pages, such as Home, About, Menu, Gallery, and Contact, each featuring an “Order Online” link. The Menu page would include a secondary navigation bar for individual categories, helping visitors find specific food types without scrolling through the entire menu.
 
+## Redesign pages
+
+- `index.html` — restaurant home page
+- `about.html` — restaurant story and introduction
+- `menu.html` — readable menu categories with in-page category navigation
+- `gallery.html` — photo gallery with an image lightbox
+- `contact.html` — address, hours, directions, and online ordering
+
+The shared responsive navigation appears on every page, including a direct Order Online link. Menu examples are grouped by category; online ordering links to the live menu for its complete selection and current prices. The gallery lightbox and mobile navigation are JavaScript interactions.
+
 
 
 MIS 481 – Project 2
