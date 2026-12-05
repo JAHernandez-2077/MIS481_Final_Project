@@ -1,33 +1,62 @@
-// Lightweight browser behavior for the static Pho Real HTML snapshot.
 document.addEventListener("DOMContentLoaded", () => {
-  const carousel = document.querySelector(".alice-carousel");
-  if (carousel) {
-    const slides = [...carousel.querySelectorAll(".alice-carousel__stage-item:not(.__cloned)")];
-    const dots = [...carousel.querySelectorAll(".alice-carousel__dots-item")];
-    let current = 0;
+  const menuButton = document.querySelector(".nav-toggle");
+  const navigation = document.querySelector(".primary-nav");
 
-    const showSlide = (index) => {
-      current = (index + slides.length) % slides.length;
-      slides.forEach((slide, i) => {
-        slide.style.display = i === current ? "inline-block" : "none";
-      });
-      dots.forEach((dot, i) => dot.classList.toggle("__active", i === current));
-    };
+  if (menuButton && navigation) {
+    menuButton.addEventListener("click", () => {
+      const isOpen = navigation.classList.toggle("open");
+      menuButton.setAttribute("aria-expanded", String(isOpen));
+    });
 
-    dots.forEach((dot, i) => dot.addEventListener("click", () => showSlide(i)));
-    showSlide(0);
-    setInterval(() => showSlide(current + 1), 5000);
+    navigation.addEventListener("click", (event) => {
+      if (event.target instanceof HTMLAnchorElement) {
+        navigation.classList.remove("open");
+        menuButton.setAttribute("aria-expanded", "false");
+      }
+    });
   }
 
-  const menuButton = document.querySelector("header button");
-  const desktopNav = document.querySelector("header nav");
-  if (menuButton && desktopNav) {
-    const mobileNav = desktopNav.cloneNode(true);
-    mobileNav.className = "mobile-nav";
-    mobileNav.querySelectorAll("a").forEach((link) => {
-      link.addEventListener("click", () => mobileNav.classList.remove("open"));
+  const categoryLinks = [...document.querySelectorAll(".category-nav a")];
+  if (categoryLinks.length) {
+    const categories = categoryLinks
+      .map((link) => document.querySelector(link.getAttribute("href")))
+      .filter((category) => category instanceof HTMLElement);
+
+    const observer = new IntersectionObserver((entries) => {
+      const visibleCategory = entries
+        .filter((entry) => entry.isIntersecting)
+        .sort((first, second) => second.intersectionRatio - first.intersectionRatio)[0];
+      if (!visibleCategory) return;
+
+      categoryLinks.forEach((link) => {
+        const isCurrent = link.hash === `#${visibleCategory.target.id}`;
+        link.classList.toggle("active", isCurrent);
+        if (isCurrent) link.setAttribute("aria-current", "location");
+        else link.removeAttribute("aria-current");
+      });
+    }, { rootMargin: "-25% 0px -60% 0px", threshold: [0, 0.1, 0.5] });
+
+    categories.forEach((category) => observer.observe(category));
+  }
+
+  const lightbox = document.querySelector(".lightbox");
+  const lightboxImage = lightbox?.querySelector("img");
+  const lightboxClose = lightbox?.querySelector(".lightbox-close");
+  if (lightbox instanceof HTMLDialogElement && lightboxImage instanceof HTMLImageElement) {
+    document.querySelectorAll(".gallery-photo").forEach((photo) => {
+      photo.addEventListener("click", () => {
+        const fullImage = photo.getAttribute("data-full-image");
+        const thumbnail = photo.querySelector("img");
+        if (!fullImage || !(thumbnail instanceof HTMLImageElement)) return;
+        lightboxImage.src = fullImage;
+        lightboxImage.alt = thumbnail.alt;
+        lightbox.showModal();
+      });
     });
-    document.querySelector("header").appendChild(mobileNav);
-    menuButton.addEventListener("click", () => mobileNav.classList.toggle("open"));
+
+    lightboxClose?.addEventListener("click", () => lightbox.close());
+    lightbox.addEventListener("click", (event) => {
+      if (event.target === lightbox) lightbox.close();
+    });
   }
 });
