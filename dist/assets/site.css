@@ -1261,6 +1261,11 @@ h2 em {
   color: #d9d1b9;
   font-size: 0.82rem;
 }
+.project-note {
+  max-width: 220px;
+  font-size: 0.78rem;
+  line-height: 1.4;
+}
 .dining-hero {
   isolation: isolate;
   overflow: hidden;
