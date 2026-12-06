@@ -1,0 +1,2924 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#23211a" />
+    <meta
+      name="description"
+      content="Search the Phở Real menu by name, ingredient or item code, compare size prices, and build a demonstration order."
+    />
+    <title>Our menu | Phở Real</title>
+    <link rel="icon" href="assets/logo.webp" />
+    <link rel="stylesheet" href="assets/fonts.css" />
+    <link rel="stylesheet" href="assets/site.css" />
+    <script src="assets/site.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <div class="nav-wrap">
+        <a class="brand" href="index.html" aria-label="Phở Real restaurant home"
+          ><img
+            src="assets/logo.webp"
+            width="334"
+            height="273"
+            alt="Phở Real Vietnamese Cuisine &amp; Venue"
+        /></a>
+        <nav id="primary-nav" aria-label="Main navigation">
+          <a href="index.html">Home</a><a href="menu.html" aria-current="page">Menu</a
+          ><a href="gallery.html">Gallery</a><a href="visit.html">Visit & About</a>
+        </nav>
+        <div class="nav-tools">
+          <a class="order-link" href="menu.html?order=1"
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              class="icon"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.65"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M5 8h14l1 13H4L5 8Z" />
+              <path d="M9 9V6a3 3 0 0 1 6 0v3" /></svg
+            ><span>Order Online</span></a
+          ><button
+            type="button"
+            hidden
+            class="nav-toggle"
+            aria-label="Open navigation"
+            aria-controls="primary-nav"
+            aria-expanded="false"
+          >
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              class="icon"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.65"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M3 6h18M3 12h18M3 18h18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main id="main">
+      <section class="inner-hero">
+        <div class="wrap">
+          <p class="eyebrow"><i aria-hidden="true"></i>Vietnamese cuisine</p>
+          <h1>Our <em>menu</em></h1>
+          <p>Search in English or Vietnamese, or browse one category at a time.</p>
+        </div>
+      </section>
+      <div class="wrap menu-wrap">
+        <p class="order-note" id="order-note">
+          <strong>Demo ordering.</strong> Choose dishes and sizes to try a pickup order. No order is
+          sent or payment collected.
+        </p>
+        <div class="menu-toolbar" hidden>
+          <label class="search"
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              class="icon"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.65"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="10" cy="10" r="6.5" />
+              <path d="m15 15 6 6" /></svg
+            ><span class="sr">Search the menu</span
+            ><input
+              type="search"
+              id="dish-search"
+              placeholder="Search dishes, ingredients, or item codes" /></label
+          ><button class="btn green" type="button" id="show-bag">
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              class="icon"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.65"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M5 8h14l1 13H4L5 8Z" />
+              <path d="M9 9V6a3 3 0 0 1 6 0v3" /></svg
+            ><span>Demo bag (<span id="bag-count">0</span>)</span>
+          </button>
+        </div>
+        <div class="menu-layout">
+          <aside>
+            <nav class="category-nav" aria-label="Menu categories">
+              <h2>Categories</h2>
+              <a href="menu.html?category=all" data-category="all">All categories</a
+              ><a
+                href="menu.html?category=appetizers#category-appetizers"
+                data-category="appetizers"
+                >Appetizers</a
+              ><a href="menu.html?category=pho#category-pho" data-category="pho">Phở noodle soups</a
+              ><a href="menu.html?category=sides#category-sides" data-category="sides">Phở sides</a
+              ><a
+                href="menu.html?category=rice-plates#category-rice-plates"
+                data-category="rice-plates"
+                >Rice plates</a
+              ><a
+                href="menu.html?category=fried-rice#category-fried-rice"
+                data-category="fried-rice"
+                >Fried rice</a
+              ><a
+                href="menu.html?category=spring-rolls#category-spring-rolls"
+                data-category="spring-rolls"
+                >Roll-your-own spring rolls</a
+              ><a
+                href="menu.html?category=vermicelli#category-vermicelli"
+                data-category="vermicelli"
+                >Vermicelli bowls</a
+              ><a
+                href="menu.html?category=egg-noodles#category-egg-noodles"
+                data-category="egg-noodles"
+                >Stir-fried egg noodles</a
+              ><a href="menu.html?category=banh-mi#category-banh-mi" data-category="banh-mi"
+                >Bánh mì sandwiches</a
+              ><a href="menu.html?category=drinks#category-drinks" data-category="drinks"
+                >Coffee &amp; milk tea</a
+              ><a
+                href="menu.html?category=fruit-teas#category-fruit-teas"
+                data-category="fruit-teas"
+                >Fruit teas</a
+              ><a href="menu.html?category=smoothies#category-smoothies" data-category="smoothies"
+                >Smoothies</a
+              ><a href="menu.html?category=toppings#category-toppings" data-category="toppings"
+                >Drink toppings</a
+              >
+            </nav>
+            <label class="cat-select" hidden
+              >Category<select id="mobile-category">
+                <option value="all">All categories</option>
+                <option value="appetizers">Appetizers</option>
+                <option value="pho">Phở noodle soups</option>
+                <option value="sides">Phở sides</option>
+                <option value="rice-plates">Rice plates</option>
+                <option value="fried-rice">Fried rice</option>
+                <option value="spring-rolls">Roll-your-own spring rolls</option>
+                <option value="vermicelli">Vermicelli bowls</option>
+                <option value="egg-noodles">Stir-fried egg noodles</option>
+                <option value="banh-mi">Bánh mì sandwiches</option>
+                <option value="drinks">Coffee &amp; milk tea</option>
+                <option value="fruit-teas">Fruit teas</option>
+                <option value="smoothies">Smoothies</option>
+                <option value="toppings">Drink toppings</option>
+              </select></label
+            >
+          </aside>
+          <div>
+            <p class="result-count" id="result-count" aria-live="polite"></p>
+            <p class="sr" id="bag-status" role="status"></p>
+            <section class="menu-group" data-group="appetizers" id="category-appetizers">
+              <h2>Appetizers</h2>
+              <p class="cat-vi" lang="vi">Khai vị</p>
+              <article
+                class="dish"
+                data-item="appetizers-0"
+                data-name="Egg rolls"
+                data-search="A1 Egg rolls Chả Giò Four rolls filled with pork, mushrooms, noodles and vegetables. appetizers"
+              >
+                <div class="dish-text">
+                  <span class="item-code">A1</span>
+                  <h3>Egg rolls</h3>
+                  <p class="vi" lang="vi">Chả Giò</p>
+                  <p>Four rolls filled with pork, mushrooms, noodles and vegetables.</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="950">$9.50</span
+                  ><button class="add" type="button" hidden aria-label="Add Egg rolls to demo bag">
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="appetizers-1"
+                data-name="Shrimp &amp; pork spring rolls"
+                data-search="A2 Shrimp &amp; pork spring rolls Gỏi Cuốn Tôm Thịt Two rolls with poached shrimp and pork. Served with peanut sauce. appetizers"
+              >
+                <div class="dish-text">
+                  <span class="item-code">A2</span>
+                  <h3>Shrimp &amp; pork spring rolls</h3>
+                  <p class="vi" lang="vi">Gỏi Cuốn Tôm Thịt</p>
+                  <p>Two rolls with poached shrimp and pork. Served with peanut sauce.</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="750">$7.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Shrimp &amp; pork spring rolls to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="appetizers-2"
+                data-name="Grilled pork spring rolls"
+                data-search="A3 Grilled pork spring rolls Gỏi Cuốn Thịt Nướng Two rolls with grilled pork and vegetables. appetizers"
+              >
+                <div class="dish-text">
+                  <span class="item-code">A3</span>
+                  <h3>Grilled pork spring rolls</h3>
+                  <p class="vi" lang="vi">Gỏi Cuốn Thịt Nướng</p>
+                  <p>Two rolls with grilled pork and vegetables.</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="750">$7.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Grilled pork spring rolls to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="appetizers-3"
+                data-name="Grilled chicken spring rolls"
+                data-search="A4 Grilled chicken spring rolls Gỏi Cuốn Gà Nướng Two rolls with grilled chicken and vegetables. appetizers"
+              >
+                <div class="dish-text">
+                  <span class="item-code">A4</span>
+                  <h3>Grilled chicken spring rolls</h3>
+                  <p class="vi" lang="vi">Gỏi Cuốn Gà Nướng</p>
+                  <p>Two rolls with grilled chicken and vegetables.</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="750">$7.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Grilled chicken spring rolls to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="appetizers-4"
+                data-name="Grilled beef spring rolls"
+                data-search="A5 Grilled beef spring rolls Gỏi Cuốn Bò Nướng Two rolls with grilled beef and vegetables. appetizers"
+              >
+                <div class="dish-text">
+                  <span class="item-code">A5</span>
+                  <h3>Grilled beef spring rolls</h3>
+                  <p class="vi" lang="vi">Gỏi Cuốn Bò Nướng</p>
+                  <p>Two rolls with grilled beef and vegetables.</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="750">$7.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Grilled beef spring rolls to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="appetizers-5"
+                data-name="Sugarcane shrimp spring rolls"
+                data-search="A6 Sugarcane shrimp spring rolls Gỏi Cuốn Chạo Tôm Two rolls with vegetables and ground shrimp on sugarcane. appetizers"
+              >
+                <div class="dish-text">
+                  <span class="item-code">A6</span>
+                  <h3>Sugarcane shrimp spring rolls</h3>
+                  <p class="vi" lang="vi">Gỏi Cuốn Chạo Tôm</p>
+                  <p>Two rolls with vegetables and ground shrimp on sugarcane.</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="950">$9.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Sugarcane shrimp spring rolls to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="appetizers-6"
+                data-name="Tofu spring rolls"
+                data-search="A7 Tofu spring rolls Gỏi Cuốn Đậu Hũ Two rolls with fried tofu and vegetables. appetizers"
+              >
+                <div class="dish-text">
+                  <span class="item-code">A7</span>
+                  <h3>Tofu spring rolls</h3>
+                  <p class="vi" lang="vi">Gỏi Cuốn Đậu Hũ</p>
+                  <p>Two rolls with fried tofu and vegetables.</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="750">$7.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Tofu spring rolls to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="appetizers-7"
+                data-name="House roll sampler"
+                data-search="A8 House roll sampler Khai Vị Đặc Biệt Three egg rolls and two spring rolls. appetizers"
+              >
+                <div class="dish-text">
+                  <span class="item-code">A8</span>
+                  <h3>House roll sampler</h3>
+                  <p class="vi" lang="vi">Khai Vị Đặc Biệt</p>
+                  <p>Three egg rolls and two spring rolls.</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="1350">$13.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add House roll sampler to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="appetizers-8"
+                data-name="Garlic butter wings"
+                data-search="A9 Garlic butter wings Cánh Gà Chiên Bơ Tỏi Garlic, butter, fish sauce and black pepper. appetizers"
+              >
+                <div class="dish-text">
+                  <span class="item-code">A9</span>
+                  <h3>Garlic butter wings</h3>
+                  <p class="vi" lang="vi">Cánh Gà Chiên Bơ Tỏi</p>
+                  <p>Garlic, butter, fish sauce and black pepper.</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="1175">$11.75</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Garlic butter wings to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="appetizers-9"
+                data-name="Crispy tofu"
+                data-search="A10 Crispy tofu Đậu Hũ Chiên Giòn  appetizers"
+              >
+                <div class="dish-text">
+                  <span class="item-code">A10</span>
+                  <h3>Crispy tofu</h3>
+                  <p class="vi" lang="vi">Đậu Hũ Chiên Giòn</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="1250">$12.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Crispy tofu to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="appetizers-10"
+                data-name="Fried wontons"
+                data-search="A11 Fried wontons Hoành Thánh Chiên Giòn  appetizers"
+              >
+                <div class="dish-text">
+                  <span class="item-code">A11</span>
+                  <h3>Fried wontons</h3>
+                  <p class="vi" lang="vi">Hoành Thánh Chiên Giòn</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="1250">$12.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Fried wontons to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="appetizers-11"
+                data-name="Fried calamari steak"
+                data-search="A12 Fried calamari steak Mực Chiên Giòn  appetizers"
+              >
+                <div class="dish-text">
+                  <span class="item-code">A12</span>
+                  <h3>Fried calamari steak</h3>
+                  <p class="vi" lang="vi">Mực Chiên Giòn</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="1250">$12.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Fried calamari steak to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+            </section>
+            <section class="menu-group" data-group="pho" id="category-pho">
+              <h2>Phở noodle soups</h2>
+              <p class="cat-vi" lang="vi">Phở</p>
+              <article
+                class="dish"
+                data-item="pho-0"
+                data-name="House special phở"
+                data-search="P1 House special phở Tái, Nạm, Gầu, Gân, Sách Rare beef, flank, brisket, tendon and tripe. pho"
+              >
+                <div class="dish-text">
+                  <span class="item-code">P1</span>
+                  <h3>House special phở</h3>
+                  <p class="vi" lang="vi">Tái, Nạm, Gầu, Gân, Sách</p>
+                  <p>Rare beef, flank, brisket, tendon and tripe.</p>
+                </div>
+                <div class="dish-controls">
+                  <label class="size-label"
+                    >Option<select name="size" aria-label="Option for House special phở">
+                      <option value="Medium" data-cents="1550">Medium · $15.50</option>
+                      <option value="Large" data-cents="1850">Large · $18.50</option>
+                    </select></label
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add House special phở to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="pho-1"
+                data-name="Beef short rib phở"
+                data-search="P2 Beef short rib phở Phở Sườn Bò  pho"
+              >
+                <div class="dish-text">
+                  <span class="item-code">P2</span>
+                  <h3>Beef short rib phở</h3>
+                  <p class="vi" lang="vi">Phở Sườn Bò</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="1950">$19.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Beef short rib phở to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="pho-2"
+                data-name="Oxtail phở"
+                data-search="P3 Oxtail phở Phở Đuôi Bò  pho"
+              >
+                <div class="dish-text">
+                  <span class="item-code">P3</span>
+                  <h3>Oxtail phở</h3>
+                  <p class="vi" lang="vi">Phở Đuôi Bò</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="1950">$19.50</span
+                  ><button class="add" type="button" hidden aria-label="Add Oxtail phở to demo bag">
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="pho-3"
+                data-name="Rare beef, brisket &amp; well-done beef phở"
+                data-search="P4 Rare beef, brisket &amp; well-done beef phở Tái, Nạm, Gầu  pho"
+              >
+                <div class="dish-text">
+                  <span class="item-code">P4</span>
+                  <h3>Rare beef, brisket &amp; well-done beef phở</h3>
+                  <p class="vi" lang="vi">Tái, Nạm, Gầu</p>
+                </div>
+                <div class="dish-controls">
+                  <label class="size-label"
+                    >Option<select
+                      name="size"
+                      aria-label="Option for Rare beef, brisket &amp; well-done beef phở"
+                    >
+                      <option value="Medium" data-cents="1550">Medium · $15.50</option>
+                      <option value="Large" data-cents="1750">Large · $17.50</option>
+                    </select></label
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Rare beef, brisket &amp; well-done beef phở to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="pho-4"
+                data-name="Rare beef phở"
+                data-search="P5 Rare beef phở Tái  pho"
+              >
+                <div class="dish-text">
+                  <span class="item-code">P5</span>
+                  <h3>Rare beef phở</h3>
+                  <p class="vi" lang="vi">Tái</p>
+                </div>
+                <div class="dish-controls">
+                  <label class="size-label"
+                    >Option<select name="size" aria-label="Option for Rare beef phở">
+                      <option value="Medium" data-cents="1450">Medium · $14.50</option>
+                      <option value="Large" data-cents="1750">Large · $17.50</option>
+                    </select></label
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Rare beef phở to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="pho-5"
+                data-name="Rare &amp; well-done beef phở"
+                data-search="P6 Rare &amp; well-done beef phở Tái, Chín  pho"
+              >
+                <div class="dish-text">
+                  <span class="item-code">P6</span>
+                  <h3>Rare &amp; well-done beef phở</h3>
+                  <p class="vi" lang="vi">Tái, Chín</p>
+                </div>
+                <div class="dish-controls">
+                  <label class="size-label"
+                    >Option<select
+                      name="size"
+                      aria-label="Option for Rare &amp; well-done beef phở"
+                    >
+                      <option value="Medium" data-cents="1450">Medium · $14.50</option>
+                      <option value="Large" data-cents="1750">Large · $17.50</option>
+                    </select></label
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Rare &amp; well-done beef phở to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="pho-6"
+                data-name="Rare beef &amp; tendon phở"
+                data-search="P7 Rare beef &amp; tendon phở Tái, Gân  pho"
+              >
+                <div class="dish-text">
+                  <span class="item-code">P7</span>
+                  <h3>Rare beef &amp; tendon phở</h3>
+                  <p class="vi" lang="vi">Tái, Gân</p>
+                </div>
+                <div class="dish-controls">
+                  <label class="size-label"
+                    >Option<select name="size" aria-label="Option for Rare beef &amp; tendon phở">
+                      <option value="Medium" data-cents="1450">Medium · $14.50</option>
+                      <option value="Large" data-cents="1750">Large · $17.50</option>
+                    </select></label
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Rare beef &amp; tendon phở to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="pho-7"
+                data-name="Rare beef &amp; well-done flank phở"
+                data-search="P8 Rare beef &amp; well-done flank phở Tái, Gầu  pho"
+              >
+                <div class="dish-text">
+                  <span class="item-code">P8</span>
+                  <h3>Rare beef &amp; well-done flank phở</h3>
+                  <p class="vi" lang="vi">Tái, Gầu</p>
+                </div>
+                <div class="dish-controls">
+                  <label class="size-label"
+                    >Option<select
+                      name="size"
+                      aria-label="Option for Rare beef &amp; well-done flank phở"
+                    >
+                      <option value="Medium" data-cents="1450">Medium · $14.50</option>
+                      <option value="Large" data-cents="1750">Large · $17.50</option>
+                    </select></label
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Rare beef &amp; well-done flank phở to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="pho-8"
+                data-name="Rare beef &amp; brisket phở"
+                data-search="P9 Rare beef &amp; brisket phở Tái, Nạm  pho"
+              >
+                <div class="dish-text">
+                  <span class="item-code">P9</span>
+                  <h3>Rare beef &amp; brisket phở</h3>
+                  <p class="vi" lang="vi">Tái, Nạm</p>
+                </div>
+                <div class="dish-controls">
+                  <label class="size-label"
+                    >Option<select name="size" aria-label="Option for Rare beef &amp; brisket phở">
+                      <option value="Medium" data-cents="1450">Medium · $14.50</option>
+                      <option value="Large" data-cents="1750">Large · $17.50</option>
+                    </select></label
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Rare beef &amp; brisket phở to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="pho-9"
+                data-name="Well-done beef phở"
+                data-search="P10 Well-done beef phở Chín  pho"
+              >
+                <div class="dish-text">
+                  <span class="item-code">P10</span>
+                  <h3>Well-done beef phở</h3>
+                  <p class="vi" lang="vi">Chín</p>
+                </div>
+                <div class="dish-controls">
+                  <label class="size-label"
+                    >Option<select name="size" aria-label="Option for Well-done beef phở">
+                      <option value="Medium" data-cents="1450">Medium · $14.50</option>
+                      <option value="Large" data-cents="1750">Large · $17.50</option>
+                    </select></label
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Well-done beef phở to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="pho-10"
+                data-name="Brisket &amp; flank phở"
+                data-search="P11 Brisket &amp; flank phở Nạm, Vè Dòn  pho"
+              >
+                <div class="dish-text">
+                  <span class="item-code">P11</span>
+                  <h3>Brisket &amp; flank phở</h3>
+                  <p class="vi" lang="vi">Nạm, Vè Dòn</p>
+                </div>
+                <div class="dish-controls">
+                  <label class="size-label"
+                    >Option<select name="size" aria-label="Option for Brisket &amp; flank phở">
+                      <option value="Medium" data-cents="1450">Medium · $14.50</option>
+                      <option value="Large" data-cents="1750">Large · $17.50</option>
+                    </select></label
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Brisket &amp; flank phở to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="pho-11"
+                data-name="Beef meatball phở"
+                data-search="P12 Beef meatball phở Bò Viên  pho"
+              >
+                <div class="dish-text">
+                  <span class="item-code">P12</span>
+                  <h3>Beef meatball phở</h3>
+                  <p class="vi" lang="vi">Bò Viên</p>
+                </div>
+                <div class="dish-controls">
+                  <label class="size-label"
+                    >Option<select name="size" aria-label="Option for Beef meatball phở">
+                      <option value="Medium" data-cents="1450">Medium · $14.50</option>
+                      <option value="Large" data-cents="1750">Large · $17.50</option>
+                    </select></label
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Beef meatball phở to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="pho-12"
+                data-name="Rare filet mignon phở"
+                data-search="P13 Rare filet mignon phở Phở Filet  pho"
+              >
+                <div class="dish-text">
+                  <span class="item-code">P13</span>
+                  <h3>Rare filet mignon phở</h3>
+                  <p class="vi" lang="vi">Phở Filet</p>
+                </div>
+                <div class="dish-controls">
+                  <label class="size-label"
+                    >Option<select name="size" aria-label="Option for Rare filet mignon phở">
+                      <option value="Medium" data-cents="1650">Medium · $16.50</option>
+                      <option value="Large" data-cents="1850">Large · $18.50</option>
+                    </select></label
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Rare filet mignon phở to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="pho-13"
+                data-name="Seafood &amp; shrimp phở"
+                data-search="P14 Seafood &amp; shrimp phở Phở Hải Sản, Tôm  pho"
+              >
+                <div class="dish-text">
+                  <span class="item-code">P14</span>
+                  <h3>Seafood &amp; shrimp phở</h3>
+                  <p class="vi" lang="vi">Phở Hải Sản, Tôm</p>
+                </div>
+                <div class="dish-controls">
+                  <label class="size-label"
+                    >Option<select name="size" aria-label="Option for Seafood &amp; shrimp phở">
+                      <option value="Medium" data-cents="1550">Medium · $15.50</option>
+                      <option value="Large" data-cents="1750">Large · $17.50</option>
+                    </select></label
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Seafood &amp; shrimp phở to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="pho-14"
+                data-name="Shredded skinless chicken phở"
+                data-search="P15 Shredded skinless chicken phở Phở Gà Xé không da  pho"
+              >
+                <div class="dish-text">
+                  <span class="item-code">P15</span>
+                  <h3>Shredded skinless chicken phở</h3>
+                  <p class="vi" lang="vi">Phở Gà Xé không da</p>
+                </div>
+                <div class="dish-controls">
+                  <label class="size-label"
+                    >Option<select
+                      name="size"
+                      aria-label="Option for Shredded skinless chicken phở"
+                    >
+                      <option value="Medium" data-cents="1550">Medium · $15.50</option>
+                      <option value="Large" data-cents="1750">Large · $17.50</option>
+                    </select></label
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Shredded skinless chicken phở to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="pho-15"
+                data-name="Chicken thigh phở"
+                data-search="P16 Chicken thigh phở Phở Gà Đùi  pho"
+              >
+                <div class="dish-text">
+                  <span class="item-code">P16</span>
+                  <h3>Chicken thigh phở</h3>
+                  <p class="vi" lang="vi">Phở Gà Đùi</p>
+                </div>
+                <div class="dish-controls">
+                  <label class="size-label"
+                    >Option<select name="size" aria-label="Option for Chicken thigh phở">
+                      <option value="Medium" data-cents="1550">Medium · $15.50</option>
+                      <option value="Large" data-cents="1750">Large · $17.50</option>
+                    </select></label
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Chicken thigh phở to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="pho-16"
+                data-name="Plain noodle soup"
+                data-search="P17 Plain noodle soup  Choice of beef or chicken broth. pho"
+              >
+                <div class="dish-text">
+                  <span class="item-code">P17</span>
+                  <h3>Plain noodle soup</h3>
+                  <p>Choice of beef or chicken broth.</p>
+                </div>
+                <div class="dish-controls">
+                  <label class="size-label"
+                    >Option<select name="size" aria-label="Option for Plain noodle soup">
+                      <option value="Medium" data-cents="1150">Medium · $11.50</option>
+                      <option value="Large" data-cents="1250">Large · $12.50</option>
+                    </select></label
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Plain noodle soup to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="pho-17"
+                data-name="Phở Real Super Bowl"
+                data-search="P-XL Phở Real Super Bowl Đuôi hoặc Sườn, Tái, Nạm, Gầu, Gân, Sách, Bò Viên Choice of oxtail or short ribs, with rare beef, brisket, flank, tendon, tripe and meatballs. pho"
+              >
+                <div class="dish-text">
+                  <span class="item-code">P-XL</span>
+                  <h3>Phở Real Super Bowl</h3>
+                  <p class="vi" lang="vi">Đuôi hoặc Sườn, Tái, Nạm, Gầu, Gân, Sách, Bò Viên</p>
+                  <p>
+                    Choice of oxtail or short ribs, with rare beef, brisket, flank, tendon, tripe
+                    and meatballs.
+                  </p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="2650">$26.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Phở Real Super Bowl to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+            </section>
+            <section class="menu-group" data-group="sides" id="category-sides">
+              <h2>Phở sides</h2>
+              <article
+                class="dish"
+                data-item="sides-0"
+                data-name="Short ribs"
+                data-search=" Short ribs Sườn Bò  sides"
+              >
+                <div class="dish-text">
+                  <span class="item-code"></span>
+                  <h3>Short ribs</h3>
+                  <p class="vi" lang="vi">Sườn Bò</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="750">$7.50</span
+                  ><button class="add" type="button" hidden aria-label="Add Short ribs to demo bag">
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="sides-1"
+                data-name="Oxtail"
+                data-search=" Oxtail Đuôi Bò  sides"
+              >
+                <div class="dish-text">
+                  <span class="item-code"></span>
+                  <h3>Oxtail</h3>
+                  <p class="vi" lang="vi">Đuôi Bò</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="750">$7.50</span
+                  ><button class="add" type="button" hidden aria-label="Add Oxtail to demo bag">
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="sides-2"
+                data-name="Flank"
+                data-search=" Flank Gầu  sides"
+              >
+                <div class="dish-text">
+                  <span class="item-code"></span>
+                  <h3>Flank</h3>
+                  <p class="vi" lang="vi">Gầu</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="550">$5.50</span
+                  ><button class="add" type="button" hidden aria-label="Add Flank to demo bag">
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="sides-3"
+                data-name="Tendon"
+                data-search=" Tendon Gân  sides"
+              >
+                <div class="dish-text">
+                  <span class="item-code"></span>
+                  <h3>Tendon</h3>
+                  <p class="vi" lang="vi">Gân</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="550">$5.50</span
+                  ><button class="add" type="button" hidden aria-label="Add Tendon to demo bag">
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="sides-4"
+                data-name="Tripe"
+                data-search=" Tripe Sách  sides"
+              >
+                <div class="dish-text">
+                  <span class="item-code"></span>
+                  <h3>Tripe</h3>
+                  <p class="vi" lang="vi">Sách</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="550">$5.50</span
+                  ><button class="add" type="button" hidden aria-label="Add Tripe to demo bag">
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="sides-5"
+                data-name="Brisket"
+                data-search=" Brisket Nạm  sides"
+              >
+                <div class="dish-text">
+                  <span class="item-code"></span>
+                  <h3>Brisket</h3>
+                  <p class="vi" lang="vi">Nạm</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="550">$5.50</span
+                  ><button class="add" type="button" hidden aria-label="Add Brisket to demo bag">
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="sides-6"
+                data-name="Rare beef"
+                data-search=" Rare beef Tái  sides"
+              >
+                <div class="dish-text">
+                  <span class="item-code"></span>
+                  <h3>Rare beef</h3>
+                  <p class="vi" lang="vi">Tái</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="550">$5.50</span
+                  ><button class="add" type="button" hidden aria-label="Add Rare beef to demo bag">
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="sides-7"
+                data-name="Rare filet"
+                data-search=" Rare filet Tái Filet  sides"
+              >
+                <div class="dish-text">
+                  <span class="item-code"></span>
+                  <h3>Rare filet</h3>
+                  <p class="vi" lang="vi">Tái Filet</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="750">$7.50</span
+                  ><button class="add" type="button" hidden aria-label="Add Rare filet to demo bag">
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="sides-8"
+                data-name="Soup"
+                data-search=" Soup   sides"
+              >
+                <div class="dish-text">
+                  <span class="item-code"></span>
+                  <h3>Soup</h3>
+                </div>
+                <div class="dish-controls">
+                  <label class="size-label"
+                    >Option<select name="size" aria-label="Option for Soup">
+                      <option value="Medium" data-cents="250">Medium · $2.50</option>
+                      <option value="Large" data-cents="550">Large · $5.50</option>
+                    </select></label
+                  ><button class="add" type="button" hidden aria-label="Add Soup to demo bag">
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="sides-9"
+                data-name="Vinegared onion"
+                data-search=" Vinegared onion   sides"
+              >
+                <div class="dish-text">
+                  <span class="item-code"></span>
+                  <h3>Vinegared onion</h3>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="75">$0.75</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Vinegared onion to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+            </section>
+            <section class="menu-group" data-group="rice-plates" id="category-rice-plates">
+              <h2>Rice plates</h2>
+              <p class="cat-vi" lang="vi">Cơm dĩa</p>
+              <article
+                class="dish"
+                data-item="rice-plates-0"
+                data-name="Grilled pork rice plate"
+                data-search="C1 Grilled pork rice plate Cơm Thịt Nướng  rice-plates"
+              >
+                <div class="dish-text">
+                  <span class="item-code">C1</span>
+                  <h3>Grilled pork rice plate</h3>
+                  <p class="vi" lang="vi">Cơm Thịt Nướng</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="1650">$16.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Grilled pork rice plate to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="rice-plates-1"
+                data-name="Grilled shrimp &amp; pork rice plate"
+                data-search="C2 Grilled shrimp &amp; pork rice plate Cơm Tôm, Thịt Nướng  rice-plates"
+              >
+                <div class="dish-text">
+                  <span class="item-code">C2</span>
+                  <h3>Grilled shrimp &amp; pork rice plate</h3>
+                  <p class="vi" lang="vi">Cơm Tôm, Thịt Nướng</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="1750">$17.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Grilled shrimp &amp; pork rice plate to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="rice-plates-2"
+                data-name="Grilled beef rice plate"
+                data-search="C3 Grilled beef rice plate Cơm Bò Nướng  rice-plates"
+              >
+                <div class="dish-text">
+                  <span class="item-code">C3</span>
+                  <h3>Grilled beef rice plate</h3>
+                  <p class="vi" lang="vi">Cơm Bò Nướng</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="1650">$16.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Grilled beef rice plate to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="rice-plates-3"
+                data-name="Crispy tofu rice plate"
+                data-search="C4 Crispy tofu rice plate Cơm Đậu Hũ Chiên Giòn  rice-plates"
+              >
+                <div class="dish-text">
+                  <span class="item-code">C4</span>
+                  <h3>Crispy tofu rice plate</h3>
+                  <p class="vi" lang="vi">Cơm Đậu Hũ Chiên Giòn</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="1650">$16.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Crispy tofu rice plate to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="rice-plates-4"
+                data-name="Grilled chicken rice plate"
+                data-search="C5 Grilled chicken rice plate Cơm Gà Nướng  rice-plates"
+              >
+                <div class="dish-text">
+                  <span class="item-code">C5</span>
+                  <h3>Grilled chicken rice plate</h3>
+                  <p class="vi" lang="vi">Cơm Gà Nướng</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="1650">$16.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Grilled chicken rice plate to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="rice-plates-5"
+                data-name="Shaking beef rice plate"
+                data-search="C6 Shaking beef rice plate Cơm Bò Lúc Lắc Beef filet, bell peppers and white onion. rice-plates"
+              >
+                <div class="dish-text">
+                  <span class="item-code">C6</span>
+                  <h3>Shaking beef rice plate</h3>
+                  <p class="vi" lang="vi">Cơm Bò Lúc Lắc</p>
+                  <p>Beef filet, bell peppers and white onion.</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="1650">$16.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Shaking beef rice plate to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+            </section>
+            <section class="menu-group" data-group="fried-rice" id="category-fried-rice">
+              <h2>Fried rice</h2>
+              <p class="cat-vi" lang="vi">Cơm chiên</p>
+              <article
+                class="dish"
+                data-item="fried-rice-0"
+                data-name="Dương Châu fried rice"
+                data-search="C7 Dương Châu fried rice Cơm Chiên Dương Châu With pork and shrimp. fried-rice"
+              >
+                <div class="dish-text">
+                  <span class="item-code">C7</span>
+                  <h3>Dương Châu fried rice</h3>
+                  <p class="vi" lang="vi">Cơm Chiên Dương Châu</p>
+                  <p>With pork and shrimp.</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="1750">$17.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Dương Châu fried rice to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="fried-rice-1"
+                data-name="Combination fried rice"
+                data-search="C8 Combination fried rice Cơm Chiên Thập Cẩm  fried-rice"
+              >
+                <div class="dish-text">
+                  <span class="item-code">C8</span>
+                  <h3>Combination fried rice</h3>
+                  <p class="vi" lang="vi">Cơm Chiên Thập Cẩm</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="1750">$17.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Combination fried rice to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="fried-rice-2"
+                data-name="Shrimp fried rice"
+                data-search="C9 Shrimp fried rice Cơm Chiên Tôm  fried-rice"
+              >
+                <div class="dish-text">
+                  <span class="item-code">C9</span>
+                  <h3>Shrimp fried rice</h3>
+                  <p class="vi" lang="vi">Cơm Chiên Tôm</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="1650">$16.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Shrimp fried rice to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="fried-rice-3"
+                data-name="Chicken fried rice"
+                data-search="C10 Chicken fried rice Cơm Chiên Gà  fried-rice"
+              >
+                <div class="dish-text">
+                  <span class="item-code">C10</span>
+                  <h3>Chicken fried rice</h3>
+                  <p class="vi" lang="vi">Cơm Chiên Gà</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="1650">$16.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Chicken fried rice to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="fried-rice-4"
+                data-name="Roast chicken fried rice"
+                data-search="C11 Roast chicken fried rice Cơm Chiên Gà Rôti  fried-rice"
+              >
+                <div class="dish-text">
+                  <span class="item-code">C11</span>
+                  <h3>Roast chicken fried rice</h3>
+                  <p class="vi" lang="vi">Cơm Chiên Gà Rôti</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="1850">$18.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Roast chicken fried rice to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="fried-rice-5"
+                data-name="Beef fried rice"
+                data-search="C12 Beef fried rice Cơm Chiên Bò  fried-rice"
+              >
+                <div class="dish-text">
+                  <span class="item-code">C12</span>
+                  <h3>Beef fried rice</h3>
+                  <p class="vi" lang="vi">Cơm Chiên Bò</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="1650">$16.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Beef fried rice to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+            </section>
+            <section class="menu-group" data-group="spring-rolls" id="category-spring-rolls">
+              <h2>Roll-your-own spring rolls</h2>
+              <p class="cat-vi" lang="vi">Bánh hỏi</p>
+              <article
+                class="dish"
+                data-item="spring-rolls-0"
+                data-name="Grilled pork roll platter"
+                data-search="R1 Grilled pork roll platter Bánh Hỏi Thịt Nướng  spring-rolls"
+              >
+                <div class="dish-text">
+                  <span class="item-code">R1</span>
+                  <h3>Grilled pork roll platter</h3>
+                  <p class="vi" lang="vi">Bánh Hỏi Thịt Nướng</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="1650">$16.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Grilled pork roll platter to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="spring-rolls-1"
+                data-name="Grilled beef roll platter"
+                data-search="R2 Grilled beef roll platter Bánh Hỏi Bò Nướng  spring-rolls"
+              >
+                <div class="dish-text">
+                  <span class="item-code">R2</span>
+                  <h3>Grilled beef roll platter</h3>
+                  <p class="vi" lang="vi">Bánh Hỏi Bò Nướng</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="1650">$16.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Grilled beef roll platter to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="spring-rolls-2"
+                data-name="Sugarcane shrimp roll platter"
+                data-search="R3 Sugarcane shrimp roll platter Bánh Hỏi Chạo Tôm  spring-rolls"
+              >
+                <div class="dish-text">
+                  <span class="item-code">R3</span>
+                  <h3>Sugarcane shrimp roll platter</h3>
+                  <p class="vi" lang="vi">Bánh Hỏi Chạo Tôm</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="1650">$16.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Sugarcane shrimp roll platter to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="spring-rolls-3"
+                data-name="Sugarcane shrimp &amp; pork platter"
+                data-search="R4 Sugarcane shrimp &amp; pork platter   spring-rolls"
+              >
+                <div class="dish-text">
+                  <span class="item-code">R4</span>
+                  <h3>Sugarcane shrimp &amp; pork platter</h3>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="1850">$18.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Sugarcane shrimp &amp; pork platter to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="spring-rolls-4"
+                data-name="Sugarcane shrimp &amp; beef platter"
+                data-search="R5 Sugarcane shrimp &amp; beef platter   spring-rolls"
+              >
+                <div class="dish-text">
+                  <span class="item-code">R5</span>
+                  <h3>Sugarcane shrimp &amp; beef platter</h3>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="1850">$18.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Sugarcane shrimp &amp; beef platter to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+            </section>
+            <section class="menu-group" data-group="vermicelli" id="category-vermicelli">
+              <h2>Vermicelli bowls</h2>
+              <p class="cat-vi" lang="vi">Bún</p>
+              <article
+                class="dish"
+                data-item="vermicelli-0"
+                data-name="Grilled pork vermicelli"
+                data-search="B1 Grilled pork vermicelli Bún Thịt Nướng  vermicelli"
+              >
+                <div class="dish-text">
+                  <span class="item-code">B1</span>
+                  <h3>Grilled pork vermicelli</h3>
+                  <p class="vi" lang="vi">Bún Thịt Nướng</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="1650">$16.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Grilled pork vermicelli to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="vermicelli-1"
+                data-name="Grilled pork &amp; egg roll vermicelli"
+                data-search="B2 Grilled pork &amp; egg roll vermicelli Bún Thịt Nướng Chả Giò  vermicelli"
+              >
+                <div class="dish-text">
+                  <span class="item-code">B2</span>
+                  <h3>Grilled pork &amp; egg roll vermicelli</h3>
+                  <p class="vi" lang="vi">Bún Thịt Nướng Chả Giò</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="1750">$17.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Grilled pork &amp; egg roll vermicelli to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="vermicelli-2"
+                data-name="Egg roll vermicelli"
+                data-search="B3 Egg roll vermicelli Bún Chả Giò  vermicelli"
+              >
+                <div class="dish-text">
+                  <span class="item-code">B3</span>
+                  <h3>Egg roll vermicelli</h3>
+                  <p class="vi" lang="vi">Bún Chả Giò</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="1650">$16.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Egg roll vermicelli to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="vermicelli-3"
+                data-name="Pork, shrimp &amp; egg roll vermicelli"
+                data-search="B4 Pork, shrimp &amp; egg roll vermicelli   vermicelli"
+              >
+                <div class="dish-text">
+                  <span class="item-code">B4</span>
+                  <h3>Pork, shrimp &amp; egg roll vermicelli</h3>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="1850">$18.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Pork, shrimp &amp; egg roll vermicelli to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="vermicelli-4"
+                data-name="Grilled shrimp &amp; pork vermicelli"
+                data-search="B5 Grilled shrimp &amp; pork vermicelli Bún Tôm, Thịt Nướng  vermicelli"
+              >
+                <div class="dish-text">
+                  <span class="item-code">B5</span>
+                  <h3>Grilled shrimp &amp; pork vermicelli</h3>
+                  <p class="vi" lang="vi">Bún Tôm, Thịt Nướng</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="1750">$17.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Grilled shrimp &amp; pork vermicelli to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="vermicelli-5"
+                data-name="Grilled beef vermicelli"
+                data-search="B6 Grilled beef vermicelli Bún Bò Nướng  vermicelli"
+              >
+                <div class="dish-text">
+                  <span class="item-code">B6</span>
+                  <h3>Grilled beef vermicelli</h3>
+                  <p class="vi" lang="vi">Bún Bò Nướng</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="1650">$16.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Grilled beef vermicelli to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="vermicelli-6"
+                data-name="Grilled chicken vermicelli"
+                data-search="B7 Grilled chicken vermicelli Bún Gà Nướng  vermicelli"
+              >
+                <div class="dish-text">
+                  <span class="item-code">B7</span>
+                  <h3>Grilled chicken vermicelli</h3>
+                  <p class="vi" lang="vi">Bún Gà Nướng</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="1650">$16.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Grilled chicken vermicelli to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="vermicelli-7"
+                data-name="Crispy tofu vermicelli"
+                data-search="B8 Crispy tofu vermicelli Bún Đậu Hũ Chiên Giòn  vermicelli"
+              >
+                <div class="dish-text">
+                  <span class="item-code">B8</span>
+                  <h3>Crispy tofu vermicelli</h3>
+                  <p class="vi" lang="vi">Bún Đậu Hũ Chiên Giòn</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="1650">$16.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Crispy tofu vermicelli to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="vermicelli-8"
+                data-name="Sugarcane shrimp vermicelli"
+                data-search="B9 Sugarcane shrimp vermicelli Bún Chạo Tôm  vermicelli"
+              >
+                <div class="dish-text">
+                  <span class="item-code">B9</span>
+                  <h3>Sugarcane shrimp vermicelli</h3>
+                  <p class="vi" lang="vi">Bún Chạo Tôm</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="1650">$16.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Sugarcane shrimp vermicelli to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="vermicelli-9"
+                data-name="Sugarcane shrimp, pork &amp; egg roll vermicelli"
+                data-search="B10 Sugarcane shrimp, pork &amp; egg roll vermicelli Bún Chạo Tôm, Thịt Nướng, Chả Giò  vermicelli"
+              >
+                <div class="dish-text">
+                  <span class="item-code">B10</span>
+                  <h3>Sugarcane shrimp, pork &amp; egg roll vermicelli</h3>
+                  <p class="vi" lang="vi">Bún Chạo Tôm, Thịt Nướng, Chả Giò</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="1850">$18.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Sugarcane shrimp, pork &amp; egg roll vermicelli to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="vermicelli-10"
+                data-name="House combination vermicelli"
+                data-search="B11 House combination vermicelli  Grilled pork, shrimp, sugarcane shrimp, fried tofu and an egg roll. vermicelli"
+              >
+                <div class="dish-text">
+                  <span class="item-code">B11</span>
+                  <h3>House combination vermicelli</h3>
+                  <p>Grilled pork, shrimp, sugarcane shrimp, fried tofu and an egg roll.</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="2250">$22.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add House combination vermicelli to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+            </section>
+            <section class="menu-group" data-group="egg-noodles" id="category-egg-noodles">
+              <h2>Stir-fried egg noodles</h2>
+              <p class="cat-vi" lang="vi">Mì xào</p>
+              <article
+                class="dish"
+                data-item="egg-noodles-0"
+                data-name="Crispy combination egg noodles"
+                data-search="M1 Crispy combination egg noodles Mì xào giòn thập cẩm  egg-noodles"
+              >
+                <div class="dish-text">
+                  <span class="item-code">M1</span>
+                  <h3>Crispy combination egg noodles</h3>
+                  <p class="vi" lang="vi">Mì xào giòn thập cẩm</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="1750">$17.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Crispy combination egg noodles to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="egg-noodles-1"
+                data-name="Soft combination egg noodles"
+                data-search="M2 Soft combination egg noodles Mì xào mềm thập cẩm  egg-noodles"
+              >
+                <div class="dish-text">
+                  <span class="item-code">M2</span>
+                  <h3>Soft combination egg noodles</h3>
+                  <p class="vi" lang="vi">Mì xào mềm thập cẩm</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="1750">$17.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Soft combination egg noodles to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="egg-noodles-2"
+                data-name="Beef &amp; vegetable egg noodles"
+                data-search="M3 Beef &amp; vegetable egg noodles Mì xào bò  egg-noodles"
+              >
+                <div class="dish-text">
+                  <span class="item-code">M3</span>
+                  <h3>Beef &amp; vegetable egg noodles</h3>
+                  <p class="vi" lang="vi">Mì xào bò</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="1650">$16.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Beef &amp; vegetable egg noodles to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="egg-noodles-3"
+                data-name="Shrimp &amp; vegetable egg noodles"
+                data-search="M4 Shrimp &amp; vegetable egg noodles Mì xào tôm  egg-noodles"
+              >
+                <div class="dish-text">
+                  <span class="item-code">M4</span>
+                  <h3>Shrimp &amp; vegetable egg noodles</h3>
+                  <p class="vi" lang="vi">Mì xào tôm</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="1650">$16.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Shrimp &amp; vegetable egg noodles to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="egg-noodles-4"
+                data-name="Chicken &amp; vegetable egg noodles"
+                data-search="M5 Chicken &amp; vegetable egg noodles Mì xào gà  egg-noodles"
+              >
+                <div class="dish-text">
+                  <span class="item-code">M5</span>
+                  <h3>Chicken &amp; vegetable egg noodles</h3>
+                  <p class="vi" lang="vi">Mì xào gà</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="1650">$16.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Chicken &amp; vegetable egg noodles to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="egg-noodles-5"
+                data-name="Seafood &amp; vegetable egg noodles"
+                data-search="M6 Seafood &amp; vegetable egg noodles Mì xào hải sản  egg-noodles"
+              >
+                <div class="dish-text">
+                  <span class="item-code">M6</span>
+                  <h3>Seafood &amp; vegetable egg noodles</h3>
+                  <p class="vi" lang="vi">Mì xào hải sản</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="1850">$18.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Seafood &amp; vegetable egg noodles to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="egg-noodles-6"
+                data-name="Tofu &amp; vegetable egg noodles"
+                data-search="M7 Tofu &amp; vegetable egg noodles Mì xào đậu hũ  egg-noodles"
+              >
+                <div class="dish-text">
+                  <span class="item-code">M7</span>
+                  <h3>Tofu &amp; vegetable egg noodles</h3>
+                  <p class="vi" lang="vi">Mì xào đậu hũ</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="1650">$16.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Tofu &amp; vegetable egg noodles to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+            </section>
+            <section class="menu-group" data-group="banh-mi" id="category-banh-mi">
+              <h2>Bánh mì sandwiches</h2>
+              <p class="cat-vi" lang="vi">Bánh mì</p>
+              <article
+                class="dish"
+                data-item="banh-mi-0"
+                data-name="Grilled pork bánh mì"
+                data-search="S1 Grilled pork bánh mì Bánh Mì Thịt Nướng  banh-mi"
+              >
+                <div class="dish-text">
+                  <span class="item-code">S1</span>
+                  <h3>Grilled pork bánh mì</h3>
+                  <p class="vi" lang="vi">Bánh Mì Thịt Nướng</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="1250">$12.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Grilled pork bánh mì to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="banh-mi-1"
+                data-name="Grilled chicken bánh mì"
+                data-search="S2 Grilled chicken bánh mì Bánh mì gà nướng  banh-mi"
+              >
+                <div class="dish-text">
+                  <span class="item-code">S2</span>
+                  <h3>Grilled chicken bánh mì</h3>
+                  <p class="vi" lang="vi">Bánh mì gà nướng</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="1150">$11.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Grilled chicken bánh mì to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="banh-mi-2"
+                data-name="Grilled shrimp bánh mì"
+                data-search="S3 Grilled shrimp bánh mì Bánh mì tôm nướng  banh-mi"
+              >
+                <div class="dish-text">
+                  <span class="item-code">S3</span>
+                  <h3>Grilled shrimp bánh mì</h3>
+                  <p class="vi" lang="vi">Bánh mì tôm nướng</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="1250">$12.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Grilled shrimp bánh mì to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="banh-mi-3"
+                data-name="Grilled beef bánh mì"
+                data-search="S4 Grilled beef bánh mì Bánh mì bò nướng  banh-mi"
+              >
+                <div class="dish-text">
+                  <span class="item-code">S4</span>
+                  <h3>Grilled beef bánh mì</h3>
+                  <p class="vi" lang="vi">Bánh mì bò nướng</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="1250">$12.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Grilled beef bánh mì to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="banh-mi-4"
+                data-name="Fried tofu bánh mì"
+                data-search="S5 Fried tofu bánh mì Bánh mì đậu hũ chiên  banh-mi"
+              >
+                <div class="dish-text">
+                  <span class="item-code">S5</span>
+                  <h3>Fried tofu bánh mì</h3>
+                  <p class="vi" lang="vi">Bánh mì đậu hũ chiên</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="1150">$11.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Fried tofu bánh mì to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+            </section>
+            <section class="menu-group" data-group="drinks" id="category-drinks">
+              <h2>Coffee &amp; milk tea</h2>
+              <p class="cat-vi" lang="vi">Đồ uống</p>
+              <article
+                class="dish"
+                data-item="drinks-0"
+                data-name="Vietnamese iced black coffee"
+                data-search=" Vietnamese iced black coffee Đen Đá  drinks"
+              >
+                <div class="dish-text">
+                  <span class="item-code"></span>
+                  <h3>Vietnamese iced black coffee</h3>
+                  <p class="vi" lang="vi">Đen Đá</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="550">$5.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Vietnamese iced black coffee to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="drinks-1"
+                data-name="Vietnamese iced milk coffee"
+                data-search=" Vietnamese iced milk coffee Sữa Đá  drinks"
+              >
+                <div class="dish-text">
+                  <span class="item-code"></span>
+                  <h3>Vietnamese iced milk coffee</h3>
+                  <p class="vi" lang="vi">Sữa Đá</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="650">$6.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Vietnamese iced milk coffee to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="drinks-2"
+                data-name="Coconut milk iced coffee"
+                data-search=" Coconut milk iced coffee Sữa Dừa  drinks"
+              >
+                <div class="dish-text">
+                  <span class="item-code"></span>
+                  <h3>Coconut milk iced coffee</h3>
+                  <p class="vi" lang="vi">Sữa Dừa</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="700">$7.00</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Coconut milk iced coffee to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="drinks-3"
+                data-name="Milk tea"
+                data-search=" Milk tea Trà Sữa  drinks"
+              >
+                <div class="dish-text">
+                  <span class="item-code"></span>
+                  <h3>Milk tea</h3>
+                  <p class="vi" lang="vi">Trà Sữa</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="700">$7.00</span
+                  ><button class="add" type="button" hidden aria-label="Add Milk tea to demo bag">
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="drinks-4"
+                data-name="Brown sugar boba milk tea"
+                data-search=" Brown sugar boba milk tea Trà Sữa Đường Nâu  drinks"
+              >
+                <div class="dish-text">
+                  <span class="item-code"></span>
+                  <h3>Brown sugar boba milk tea</h3>
+                  <p class="vi" lang="vi">Trà Sữa Đường Nâu</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="750">$7.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Brown sugar boba milk tea to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="drinks-5"
+                data-name="Roasted oolong milk tea"
+                data-search=" Roasted oolong milk tea Trà Sữa Oolong  drinks"
+              >
+                <div class="dish-text">
+                  <span class="item-code"></span>
+                  <h3>Roasted oolong milk tea</h3>
+                  <p class="vi" lang="vi">Trà Sữa Oolong</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="700">$7.00</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Roasted oolong milk tea to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="drinks-6"
+                data-name="Strawberry green milk tea"
+                data-search=" Strawberry green milk tea Trà Sữa Dâu  drinks"
+              >
+                <div class="dish-text">
+                  <span class="item-code"></span>
+                  <h3>Strawberry green milk tea</h3>
+                  <p class="vi" lang="vi">Trà Sữa Dâu</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="700">$7.00</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Strawberry green milk tea to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="drinks-7"
+                data-name="Mango green milk tea"
+                data-search=" Mango green milk tea Trà Sữa Xoài  drinks"
+              >
+                <div class="dish-text">
+                  <span class="item-code"></span>
+                  <h3>Mango green milk tea</h3>
+                  <p class="vi" lang="vi">Trà Sữa Xoài</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="700">$7.00</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Mango green milk tea to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="drinks-8"
+                data-name="Honeydew milk tea"
+                data-search=" Honeydew milk tea Trà Sữa Honeydew  drinks"
+              >
+                <div class="dish-text">
+                  <span class="item-code"></span>
+                  <h3>Honeydew milk tea</h3>
+                  <p class="vi" lang="vi">Trà Sữa Honeydew</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="700">$7.00</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Honeydew milk tea to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="drinks-9"
+                data-name="Thai tea"
+                data-search=" Thai tea Trà Thái  drinks"
+              >
+                <div class="dish-text">
+                  <span class="item-code"></span>
+                  <h3>Thai tea</h3>
+                  <p class="vi" lang="vi">Trà Thái</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="700">$7.00</span
+                  ><button class="add" type="button" hidden aria-label="Add Thai tea to demo bag">
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="drinks-10"
+                data-name="Taro milk tea"
+                data-search=" Taro milk tea Trà Sữa Khoai Môn  drinks"
+              >
+                <div class="dish-text">
+                  <span class="item-code"></span>
+                  <h3>Taro milk tea</h3>
+                  <p class="vi" lang="vi">Trà Sữa Khoai Môn</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="700">$7.00</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Taro milk tea to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+            </section>
+            <section class="menu-group" data-group="fruit-teas" id="category-fruit-teas">
+              <h2>Fruit teas</h2>
+              <article
+                class="dish"
+                data-item="fruit-teas-0"
+                data-name="Mango green tea"
+                data-search=" Mango green tea Trà Xoài  fruit-teas"
+              >
+                <div class="dish-text">
+                  <span class="item-code"></span>
+                  <h3>Mango green tea</h3>
+                  <p class="vi" lang="vi">Trà Xoài</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="700">$7.00</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Mango green tea to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="fruit-teas-1"
+                data-name="Strawberry green tea"
+                data-search=" Strawberry green tea Trà Dâu  fruit-teas"
+              >
+                <div class="dish-text">
+                  <span class="item-code"></span>
+                  <h3>Strawberry green tea</h3>
+                  <p class="vi" lang="vi">Trà Dâu</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="700">$7.00</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Strawberry green tea to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="fruit-teas-2"
+                data-name="Passion fruit green tea"
+                data-search=" Passion fruit green tea Trà Chanh Dây  fruit-teas"
+              >
+                <div class="dish-text">
+                  <span class="item-code"></span>
+                  <h3>Passion fruit green tea</h3>
+                  <p class="vi" lang="vi">Trà Chanh Dây</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="700">$7.00</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Passion fruit green tea to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="fruit-teas-3"
+                data-name="Lychee green tea"
+                data-search=" Lychee green tea Trà Vải  fruit-teas"
+              >
+                <div class="dish-text">
+                  <span class="item-code"></span>
+                  <h3>Lychee green tea</h3>
+                  <p class="vi" lang="vi">Trà Vải</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="700">$7.00</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Lychee green tea to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="fruit-teas-4"
+                data-name="Peach green tea"
+                data-search=" Peach green tea Trà Hồng  fruit-teas"
+              >
+                <div class="dish-text">
+                  <span class="item-code"></span>
+                  <h3>Peach green tea</h3>
+                  <p class="vi" lang="vi">Trà Hồng</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="700">$7.00</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Peach green tea to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="fruit-teas-5"
+                data-name="Peach oolong"
+                data-search=" Peach oolong Trà Hồng Oolong  fruit-teas"
+              >
+                <div class="dish-text">
+                  <span class="item-code"></span>
+                  <h3>Peach oolong</h3>
+                  <p class="vi" lang="vi">Trà Hồng Oolong</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="700">$7.00</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Peach oolong to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+            </section>
+            <section class="menu-group" data-group="smoothies" id="category-smoothies">
+              <h2>Smoothies</h2>
+              <p class="cat-vi" lang="vi">Sinh tố</p>
+              <article
+                class="dish"
+                data-item="smoothies-0"
+                data-name="Strawberry smoothie"
+                data-search=" Strawberry smoothie Sinh tố Dâu  smoothies"
+              >
+                <div class="dish-text">
+                  <span class="item-code"></span>
+                  <h3>Strawberry smoothie</h3>
+                  <p class="vi" lang="vi">Sinh tố Dâu</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="750">$7.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Strawberry smoothie to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="smoothies-1"
+                data-name="Strawberry banana smoothie"
+                data-search=" Strawberry banana smoothie Sinh tố Dâu Chuối  smoothies"
+              >
+                <div class="dish-text">
+                  <span class="item-code"></span>
+                  <h3>Strawberry banana smoothie</h3>
+                  <p class="vi" lang="vi">Sinh tố Dâu Chuối</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="750">$7.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Strawberry banana smoothie to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="smoothies-2"
+                data-name="Mango smoothie"
+                data-search=" Mango smoothie Sinh tố Xoài  smoothies"
+              >
+                <div class="dish-text">
+                  <span class="item-code"></span>
+                  <h3>Mango smoothie</h3>
+                  <p class="vi" lang="vi">Sinh tố Xoài</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="750">$7.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Mango smoothie to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="smoothies-3"
+                data-name="Honeydew smoothie"
+                data-search=" Honeydew smoothie Sinh tố honeydew  smoothies"
+              >
+                <div class="dish-text">
+                  <span class="item-code"></span>
+                  <h3>Honeydew smoothie</h3>
+                  <p class="vi" lang="vi">Sinh tố honeydew</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="750">$7.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Honeydew smoothie to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="smoothies-4"
+                data-name="Watermelon smoothie"
+                data-search=" Watermelon smoothie Sinh tố Dưa Hấu  smoothies"
+              >
+                <div class="dish-text">
+                  <span class="item-code"></span>
+                  <h3>Watermelon smoothie</h3>
+                  <p class="vi" lang="vi">Sinh tố Dưa Hấu</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="750">$7.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Watermelon smoothie to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="smoothies-5"
+                data-name="Taro smoothie"
+                data-search=" Taro smoothie Sinh tố Khoai Môn  smoothies"
+              >
+                <div class="dish-text">
+                  <span class="item-code"></span>
+                  <h3>Taro smoothie</h3>
+                  <p class="vi" lang="vi">Sinh tố Khoai Môn</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="750">$7.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Taro smoothie to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="smoothies-6"
+                data-name="Coconut smoothie"
+                data-search=" Coconut smoothie Sinh tố Dừa  smoothies"
+              >
+                <div class="dish-text">
+                  <span class="item-code"></span>
+                  <h3>Coconut smoothie</h3>
+                  <p class="vi" lang="vi">Sinh tố Dừa</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="750">$7.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Coconut smoothie to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="smoothies-7"
+                data-name="Avocado smoothie"
+                data-search=" Avocado smoothie Sinh tố Bơ  smoothies"
+              >
+                <div class="dish-text">
+                  <span class="item-code"></span>
+                  <h3>Avocado smoothie</h3>
+                  <p class="vi" lang="vi">Sinh tố Bơ</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="750">$7.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Avocado smoothie to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="smoothies-8"
+                data-name="Durian smoothie"
+                data-search=" Durian smoothie Sinh tố Sầu Riêng  smoothies"
+              >
+                <div class="dish-text">
+                  <span class="item-code"></span>
+                  <h3>Durian smoothie</h3>
+                  <p class="vi" lang="vi">Sinh tố Sầu Riêng</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="750">$7.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Durian smoothie to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="smoothies-9"
+                data-name="Chocolate Oreo smoothie"
+                data-search=" Chocolate Oreo smoothie Sinh tố Chocolate  smoothies"
+              >
+                <div class="dish-text">
+                  <span class="item-code"></span>
+                  <h3>Chocolate Oreo smoothie</h3>
+                  <p class="vi" lang="vi">Sinh tố Chocolate</p>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="750">$7.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Chocolate Oreo smoothie to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+            </section>
+            <section class="menu-group" data-group="toppings" id="category-toppings">
+              <h2>Drink toppings</h2>
+              <article
+                class="dish"
+                data-item="toppings-0"
+                data-name="Boba"
+                data-search=" Boba   toppings"
+              >
+                <div class="dish-text">
+                  <span class="item-code"></span>
+                  <h3>Boba</h3>
+                </div>
+                <div class="dish-controls">
+                  <label class="size-label"
+                    >Option<select name="size" aria-label="Option for Boba">
+                      <option value="First scoop" data-cents="0">First scoop · $0.00</option>
+                      <option value="Additional scoop" data-cents="50">
+                        Additional scoop · $0.50
+                      </option>
+                    </select></label
+                  ><button class="add" type="button" hidden aria-label="Add Boba to demo bag">
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="toppings-1"
+                data-name="Crystal boba"
+                data-search=" Crystal boba   toppings"
+              >
+                <div class="dish-text">
+                  <span class="item-code"></span>
+                  <h3>Crystal boba</h3>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="50">$0.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Crystal boba to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="toppings-2"
+                data-name="Lychee coconut jelly"
+                data-search=" Lychee coconut jelly   toppings"
+              >
+                <div class="dish-text">
+                  <span class="item-code"></span>
+                  <h3>Lychee coconut jelly</h3>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="50">$0.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Lychee coconut jelly to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="toppings-3"
+                data-name="Rainbow jelly"
+                data-search=" Rainbow jelly   toppings"
+              >
+                <div class="dish-text">
+                  <span class="item-code"></span>
+                  <h3>Rainbow jelly</h3>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="50">$0.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Rainbow jelly to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="toppings-4"
+                data-name="Strawberry popping boba"
+                data-search=" Strawberry popping boba   toppings"
+              >
+                <div class="dish-text">
+                  <span class="item-code"></span>
+                  <h3>Strawberry popping boba</h3>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="50">$0.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Strawberry popping boba to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="toppings-5"
+                data-name="Mango popping boba"
+                data-search=" Mango popping boba   toppings"
+              >
+                <div class="dish-text">
+                  <span class="item-code"></span>
+                  <h3>Mango popping boba</h3>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="50">$0.50</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Mango popping boba to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+              <article
+                class="dish"
+                data-item="toppings-6"
+                data-name="Oreo oat milk"
+                data-search=" Oreo oat milk   toppings"
+              >
+                <div class="dish-text">
+                  <span class="item-code"></span>
+                  <h3>Oreo oat milk</h3>
+                </div>
+                <div class="dish-controls">
+                  <span class="menu-price" data-size="Regular" data-cents="75">$0.75</span
+                  ><button
+                    class="add"
+                    type="button"
+                    hidden
+                    aria-label="Add Oreo oat milk to demo bag"
+                  >
+                    + Add
+                  </button>
+                </div>
+              </article>
+            </section>
+            <div id="no-results" hidden>
+              <h2>No dishes found</h2>
+              <p>Try a shorter name or browse the full menu.</p>
+              <button type="button" class="btn green" id="reset-search">Show all dishes</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <dialog id="bag" aria-labelledby="bag-title">
+        <div class="dialog-inner">
+          <div class="dialog-top">
+            <p class="eyebrow"><i aria-hidden="true"></i>Demonstration only</p>
+            <button type="button" class="icon-btn close-dialog" aria-label="Close bag">
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                class="icon"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.65"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m5 5 14 14M19 5 5 19" />
+              </svg>
+            </button>
+          </div>
+          <h2 id="bag-title">Your demo bag</h2>
+          <p class="muted">Try an order here. The restaurant receives no order or payment.</p>
+          <div id="bag-content"></div>
+        </div>
+      </dialog>
+    </main>
+    <footer>
+      <div class="wrap footer-inner">
+        <div>
+          <span class="footname">Phở Real</span>
+          <p>Vietnamese Cuisine &amp; Venue<br />Lemon Grove, California</p>
+        </div>
+        <nav aria-label="Footer navigation">
+          <a href="index.html">Home</a><a href="menu.html" aria-current="page">Menu</a
+          ><a href="gallery.html">Gallery</a><a href="visit.html">Visit & About</a>
+        </nav>
+        <div>
+          <a href="tel:+16194677000">(619) 467-7000</a>
+          <p>6966 Federal Blvd<br />Lemon Grove, CA 91945</p>
+          <a class="project-credit" href="project.html">Project overview</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

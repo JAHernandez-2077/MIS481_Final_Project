@@ -1,0 +1,58 @@
+[
+  {
+    "file": "pho.webp",
+    "size": "480x640",
+    "alt": "A black bowl of beef phở with scallions and sliced onion, beside a plate of herbs and lime.",
+    "composition": "vertical; bowl in lower half",
+    "source": "https://ez2eat.s3.amazonaws.com/media/7403/IMG_5522.jpg"
+  },
+  {
+    "file": "rice-plate.webp",
+    "size": "640x480",
+    "alt": "Grilled meat over white rice, with pickled vegetables, greens, and dipping sauce on a black plate.",
+    "composition": "landscape; food centered",
+    "source": "https://s3.ezordernow.com/loc_RCOUtTO7j9lWmrrylChok/background_images/0.jpg"
+  },
+  {
+    "file": "crispy-noodles.webp",
+    "size": "480x640",
+    "alt": "A nest of crispy noodles topped with shrimp, vegetables, and mushrooms.",
+    "composition": "portrait; overhead",
+    "source": "https://ez2eat.s3.amazonaws.com/media/7414/3.-PHO-REAL.jpg"
+  },
+  {
+    "file": "milk-tea.webp",
+    "size": "480x640",
+    "alt": "Iced milk tea with dark pearls, caramel-colored streaks, and a wide black straw.",
+    "composition": "portrait; drink centered",
+    "source": "https://ez2eat.s3.amazonaws.com/media/7408/IMG_7356.jpg"
+  },
+  {
+    "file": "mango-drink.webp",
+    "size": "480x640",
+    "alt": "A bright orange iced drink in a Pho Real cup with a mango garnish.",
+    "composition": "portrait; drink centered",
+    "source": "https://ez2eat.s3.amazonaws.com/media/7412/IMG_7338.jpg"
+  },
+  {
+    "file": "dining-room.webp",
+    "size": "640x480",
+    "alt": "Dining tables, potted greenery, and pendant lights inside Pho Real.",
+    "composition": "landscape; interior view",
+    "source": "https://ez2eat.s3.amazonaws.com/media/7416/IMG_5552.jpg"
+  },
+  {
+    "file": "storefront.webp",
+    "size": "640x480",
+    "alt": "Pho Real’s sign and entrance beneath a clear sky in Lemon Grove.",
+    "composition": "landscape; sign upper right",
+    "source": "https://ez2eat.s3.amazonaws.com/media/7415/IMG_5551.jpg"
+  },
+  {
+    "file": "shrimp-rice.webp",
+    "size": "480x640",
+    "alt": "Shrimp fried rice with egg and herbs on a black plate.",
+    "composition": "portrait; overhead",
+    "source": "https://ez2eat.s3.amazonaws.com/media/7413/IMG_5491.jpg"
+  }
+]
