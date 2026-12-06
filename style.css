@@ -767,3 +767,36 @@ h3 { font-size: 1.45rem; }
 #reservation-date::-webkit-calendar-picker-indicator {
   cursor: pointer;
 }
+/* ========================================
+   Menu Item Hover Effect
+   ======================================== */
+
+.dish-list article {
+  padding: 16px 12px;
+  border-radius: 5px;
+  border-left: 3px solid transparent;
+  transition: background-color 0.25s ease,
+              border-color 0.25s ease,
+              transform 0.25s ease,
+              box-shadow 0.25s ease;
+}
+
+.dish-list article:hover {
+  background-color: var(--cream);
+  border-left-color: var(--green);
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Highlight Menu Item Name */
+
+.dish-list article:hover h3 {
+  color: var(--green);
+}
+
+/* Highlight Menu Item Price */
+
+.dish-list article:hover .dish-price {
+  color: var(--rust);
+  font-weight: 700;
+}
