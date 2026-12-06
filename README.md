@@ -1,49 +1,73 @@
-# Phở Real | Vietnamese Cuisine & Venue
+https://phorealsd.com/
 
-A five-page student project for Phở Real in Lemon Grove, California. The original business site is https://phorealsd.com/.
+Pho Real (https://phorealsd.com/) has several issues with its current website. The navigation links keep users on the same page and merely scroll to different sections, making navigation less effective. In addition, all website information appears on a single, lengthy page, requiring users to scroll through substantial content to locate the menu, gallery, or restaurant information. The menu is also overly condensed and contains numerous categories and items, making it difficult to read and navigate. The redesign proposal recommends revising the website’s navigation bar to direct visitors to separate pages, such as Home, About, Menu, Gallery, and Contact, each featuring an “Order Online” link. The Menu page would include a secondary navigation bar for individual categories, helping visitors find specific food types without scrolling through the entire menu.
 
-## Open the site
+Redesign pages
+index.html — restaurant home page
+about.html — restaurant story and introduction
+menu.html — readable menu categories with in-page category navigation
+gallery.html — photo gallery with an image lightbox
+contact.html — address, hours, directions, and online ordering
+The shared responsive navigation appears on every page, including a direct Order Online link. Menu examples are grouped by category; online ordering links to the live menu for its complete selection and current prices. The gallery lightbox and mobile navigation are JavaScript interactions.
 
-From this repository, run `python3 -m http.server 8000 --directory dist` and visit http://localhost:8000/. The published site uses plain HTML, CSS, and JavaScript. It has no package installation, build step, database, or server-side order endpoint.
+MIS 481 – Project 2
 
-| Page | File | Purpose |
-| --- | --- | --- |
-| Project overview | dist/project.html | Business selection, original problems, and redesign decisions |
-| Restaurant | dist/index.html | Restaurant homepage, dishes, address, and opening hours |
-| Menu | dist/menu.html | All 13 categories, search, size prices, and demonstration bag |
-| Gallery | dist/gallery.html | Eight photos, category filters, and keyboard-accessible photo viewer |
-| Visit & About | dist/visit.html | Restaurant background, directions, phone, hours, and FAQ |
+Local Business Website Redesign
 
-## How the main feature works
+Project Goal
 
-The menu has 114 entries in 13 categories. Each dish is an HTML article. Names and prices appear in the HTML even before JavaScript runs. A dish with several sizes has a single size selector. To change a dish, edit its article in `dist/menu.html`, including the search text, displayed labels, item name, and prices in cents. Keep its item ID stable. The source prices and restaurant information reflect the review on December 4, 2026.
+Your team will act as a digital consulting firm. Select a local business with an existing website, identify opportunities for improvement, and develop a modern redesign concept that improves the customer experience.
 
-In `dist/assets/site.js`, `plain()` lowercases strings, decomposes Vietnamese accent marks, and maps đ to d. `applyFilters()` checks whether the active category matches and whether every search word occurs in the dish record. Typing starts a search across all categories. Selecting a category afterwards narrows those results. The page URL retains both choices.
+This is an academic project and is not the official website of the business.
 
-The demo bag stores item IDs, sizes, and quantities in session storage, with an in-memory fallback. Current menu prices determine subtotals in whole cents. Finishing a demo order clears the bag. Nothing is sent to the restaurant and there is no checkout, payment, or collection of contact details.
+Team Requirements
 
-The gallery opens the selected photo in a native dialog and moves within the current filter. Left and Right move between photos. Escape closes the dialog. The Visit & About FAQ uses native HTML details and summary elements.
+Work in teams of 4–5 students. Assign responsibilities such as project manager, analyst, designer, developer, and content specialist. Every team member must contribute meaningfully and explain their work. Use GitHub and AI-assisted tools responsibly. Individual Contributions
 
-## Publish
+Each student must complete their work on an individual GitHub branch named with their name or assigned feature, such as:
 
-Import this folder into a GitHub repository. Include `dist`, `netlify.toml`, `photo-sources.json`, `licenses`, and this README. In Netlify, import that repository, leave the build command blank, and use `dist` as the publish directory. For a manual deploy, upload the unzipped `dist` folder to Netlify Drop.
+maria-homepage david-contact-form alex-product-filter
 
-## If the restaurant adopts the site
+Student contributions will be evaluated primarily through their GitHub branch, including:
 
-Share the homepage with the owner for review. The live restaurant still operates its own domain and ordering provider. Before launch, have the owner verify the menu prices, hours, photos, and which ordering URL they want diners to use. Search the four business pages and the project overview for `menu.html?order=1` to find the order buttons. Point them to the owner-approved provider, retire the classroom bag and project link on the production copy, and test a provider-approved ordering path. The academic copy can stay in demo mode.
+Meaningful commits Commit frequency and messages Quality of submitted work Pull requests and merged changes Ability to explain their code during the presentation Students should push their work regularly throughout the project. Copying work at the end of the project or making changes outside the repository may make contributions difficult to verify. Individual grades may be adjusted if a student’s GitHub activity and demonstrated contribution do not match the team’s final product.
 
-Publish through a restaurant-owned account and connect the domain only with the owner’s authorization. Keep the previous site available during the switch so the owner can restore it if needed.
+Website Requirements
 
-## Reproduce the classroom demo
+Your team must:
 
-1. Open the restaurant homepage. The gold Order Online button is centered over the food photograph. Select it to start demo ordering. Use the Project overview link in the footer to introduce the class analysis.
-2. Search for `banh mi`. Five sandwiches appear. A search for `unfindabledish` shows the empty state. Choose Show all dishes to reset.
-3. Choose Phở noodle soups. Set P1 to Large, add it, and open Demo bag. Increase the quantity to two. The displayed subtotal is $37.00. Finish the demo order and check the confirmation.
-4. Open Gallery, choose Drinks, open Iced milk tea, then select Next to see Mango drink.
-5. At a phone width, open the navigation, choose Menu, and select Bánh mì sandwiches. On Visit & About, expand the question about tofu.
+Select and receive approval for a local business with an existing public website. Identify at least three specific problems with the current website. Explain why each problem matters and how your redesign addresses it. Create a five-page website: Project overview homepage Modern business homepage Three additional business pages Include: Responsive design for desktop and mobile Functional navigation Meaningful content and visuals At least two working interactive features One main technology enhancement Possible features include:
 
-## Sources and contributions
+Search or filtering Interactive FAQ Price calculator Product or service comparison Simulated contact or appointment form Interactive map AI-assisted recommendation or information feature Keep features simple, useful, and relevant to the selected business. Advanced features are optional.
 
-The student selected the approved restaurant, supplied the logo, identified the original usability problems, and proposed separate pages and a category menu. ChatGPT assisted with source research, menu organization, implementation, browser testing, and drafting the proposal and slides. Add any other team members' actual work before submission.
+Technology Expectations
 
-Restaurant information, menu prices, and photographs come from Pho Real's website. Individual photo sources are recorded in `photo-sources.json`. The uploaded logo is used as provided. The restaurant menu gives conflicting English and Vietnamese descriptions for platters R4 and R5, so those two entries use the English labels. DM Sans and Instrument Serif are distributed under the included SIL Open Font Licenses.
+You may use:
+
+HTML, CSS, and JavaScript GitHub and GitHub Copilot Netlify Approved templates, APIs, or AI tools You are not required to build:
+
+User authentication Real payment or checkout systems Real reservations A custom backend or database All forms, carts, or reservations must operate in demonstration mode.
+
+AI Use
+
+You may use AI tools for this project. However, you are responsible for testing the generated work, understanding the final code, and documenting how AI was used.
+
+Deliverables
+
+Business proposal and website analysis Business name and URL At least three website problems Proposed redesign approach Published website Public Netlify URL GitHub repository Five functioning pages Responsive layout and working features Final presentation Explain the business and identified problems Demonstrate the redesigned website Explain the interactive features and technology enhancement Discuss AI use and team contributions Timeline
+
+Week 1 — Thursday, November 12: Meet with your teammates, select a local business, identify problems with its existing website, and create individual GitHub branches. Submit the business website URL and a list of the identified problems to the instructor. Week 2 — Thursday, November 19: Finalize the redesign plan and sitemap. Begin building pages and interactive features. Freeze the project scope. Week 3 — Thanksgiving week, Thursday, November 26: No class. Continue development independently and complete the website features. Week 4 — Thursday, December 3: Test the website on desktop and mobile, deploy it to Netlify, verify GitHub contributions, and rehearse the presentation. Final Presentations — Thursday, December 10: Present and demonstrate the redesigned website. Submit the final GitHub repository, Netlify URL, and any final corrections. Important Policies
+
+Include an academic-project disclaimer in the footer. Do not imply that the website is officially affiliated with the business.
+
+Additional Details
+
+The technology enhancement can include mobile-friendly design, a comprehensive search tool, a restaurant reservation system, a recommendation tool, an interactive map, or any other feature that adds meaningful functionality to the selected business. Your presentation should include:
+
+Introduction
+Problems with the original website
+Proposed redesign
+Website demonstration
+Interactive features and technology enhancement
+Use of AI
+Team members’ roles and contributions Do not collect real payment information or sensitive personal data. Use original, licensed, or AI-generated content whenever possible. Build fewer features well rather than adding features you cannot explain or test.
