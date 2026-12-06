@@ -400,3 +400,370 @@ h3 { font-size: 1.45rem; }
     transform: none;
   }
 }
+/* ========================================
+   Reservation System
+   ======================================== */
+
+.reservation-trigger {
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.contact-phone {
+  color: var(--green);
+  transition: color 0.2s;
+}
+
+.contact-phone:hover {
+  color: var(--rust);
+  text-decoration: underline;
+}
+
+/* Reservation Pop-up */
+
+.reservation-dialog {
+  position: fixed;
+  width: min(94vw, 650px);
+  max-width: none;
+  max-height: 92vh;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--paper);
+  color: var(--ink);
+  overflow-y: auto;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+}
+
+.reservation-dialog::backdrop {
+  background: rgba(15, 18, 15, 0.85);
+}
+
+/* Reservation Header */
+
+.reservation-header {
+  position: relative;
+  padding: 35px 30px;
+  background: var(--green);
+  color: var(--paper);
+}
+
+.reservation-header .eyebrow {
+  color: #e8c1a8;
+}
+
+.reservation-header h2 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.reservation-header p:last-child {
+  margin-bottom: 0;
+  color: var(--cream);
+}
+
+/* Close Button */
+
+.reservation-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 42px;
+  height: 42px;
+  border: none;
+  border-radius: 3px;
+  background: var(--rust);
+  color: white;
+  font-size: 28px;
+  line-height: 1;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.reservation-close:hover {
+  background: #873a28;
+}
+
+/* Reservation Content */
+
+.reservation-content {
+  padding: 28px;
+}
+
+.reservation-content h3 {
+  color: var(--green);
+  margin-bottom: 12px;
+  font-size: 1.6rem;
+}
+
+.reservation-content label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 0.87rem;
+  font-weight: 700;
+}
+
+.reservation-field {
+  margin-bottom: 16px;
+}
+
+.reservation-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+/* Form Inputs */
+
+.reservation-content input:not([type="radio"]),
+.reservation-content select {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  min-height: 46px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  background: white;
+  color: var(--ink);
+  font-family: "DM Sans", sans-serif;
+  font-size: 0.95rem;
+}
+
+.reservation-content input:focus,
+.reservation-content select:focus {
+  outline: 2px solid var(--green);
+  outline-offset: 2px;
+}
+
+/* Disabled Personal Information */
+
+.reservation-content input:disabled {
+  background: #eae8e1;
+  color: var(--muted);
+  cursor: not-allowed;
+  opacity: 1;
+}
+
+.reservation-content fieldset {
+  padding: 0;
+  margin: 0;
+  border: none;
+  min-width: 0;
+}
+
+.reservation-content legend {
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+/* Business Hours */
+
+.reservation-hours {
+  color: var(--muted);
+  font-size: 0.85rem;
+  margin-bottom: 18px;
+}
+
+/* Form Buttons */
+
+.reservation-submit {
+  width: 100%;
+  cursor: pointer;
+}
+
+.reservation-submit:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Availability Results */
+
+.reservation-result {
+  margin-top: 20px;
+  padding: 18px;
+  background: var(--cream);
+  border-left: 4px solid var(--green);
+  font-size: 0.9rem;
+  overflow-wrap: anywhere;
+}
+
+.reservation-result[hidden],
+.reservation-alert-section[hidden] {
+  display: none;
+}
+
+.reservation-result p:last-child {
+  margin-bottom: 0;
+}
+
+/* Availability Alerts */
+
+.reservation-alert-section {
+  margin-top: 28px;
+  padding-top: 25px;
+  border-top: 1px solid var(--line);
+}
+
+.reservation-description {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.reservation-demo-notice {
+  background: var(--cream);
+  border-left: 3px solid var(--rust);
+  padding: 12px;
+  margin-bottom: 20px;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+/* Phone Number Layout */
+
+.reservation-phone {
+  display: flex;
+  gap: 8px;
+}
+
+.reservation-country-code {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  border: 1px solid var(--line);
+  background: var(--cream);
+  border-radius: 3px;
+  white-space: nowrap;
+  font-size: 0.85rem;
+}
+
+/* Alert Preferences */
+
+.reservation-radio {
+  display: flex !important;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  margin-bottom: 10px !important;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.reservation-radio:hover {
+  background: var(--cream);
+}
+
+.reservation-radio input {
+  accent-color: var(--green);
+}
+
+.reservation-disclaimer {
+  margin: 18px 0 0;
+  color: var(--muted);
+  font-size: 0.75rem;
+  text-align: center;
+}
+
+/* Additional Navigation Space */
+
+@media (min-width: 1001px) {
+  .primary-nav {
+    gap: clamp(0.65rem, 1.5vw, 1.8rem);
+  }
+}
+
+/* Responsive Navigation With Extra Button */
+
+@media (max-width: 1000px) {
+  .site-header {
+    min-height: 72px;
+  }
+
+  .nav-toggle {
+    display: block;
+  }
+
+  .primary-nav {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.3rem;
+    padding: 1rem 1.5rem;
+    background: var(--paper);
+    border-top: 1px solid var(--line);
+    box-shadow: 0 14px 18px rgba(0,0,0,0.1);
+  }
+
+  .primary-nav.open {
+    display: flex;
+  }
+
+  .primary-nav .button {
+    margin-top: 4px;
+  }
+
+  .category-nav {
+    top: 72px;
+  }
+}
+
+/* Mobile Reservation Layout */
+
+@media (max-width: 540px) {
+  .reservation-dialog {
+    width: 95vw;
+    max-height: 94vh;
+  }
+
+  .reservation-header {
+    padding: 30px 20px;
+  }
+
+  .reservation-header h2 {
+    font-size: 2rem;
+  }
+
+  .reservation-content {
+    padding: 20px;
+  }
+
+  .reservation-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .contact-actions .button {
+    flex: 1;
+  }
+}
+/* Reservation Date Input */
+
+#reservation-date {
+  cursor: text;
+}
+
+#reservation-date::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+}
+/* Reservation Date Input */
+
+#reservation-date {
+  cursor: text;
+}
+
+#reservation-date::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+}
