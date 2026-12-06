@@ -284,8 +284,18 @@ function initializeGallery() {
   const photos = Array.from(document.querySelectorAll(".gallery-photo"));
   const lightbox = document.querySelector("#lightbox");
   const currentPhoto = document.querySelector("#big-photo");
-  let visible = photos.slice();
+  let visible = [];
   let index = 0;
+  function applyFilter(key) {
+    visible = photos.filter((link) => {
+      const figure = link.closest("figure");
+      return key === "all"
+        ? !figure.hasAttribute("data-hide-from-all")
+        : figure.dataset.kind === key;
+    });
+    for (const link of photos) link.closest("figure").hidden = !visible.includes(link);
+  }
+  applyFilter("all");
   function show(offset) {
     index = (index + offset + visible.length) % visible.length;
     const link = visible[index];
@@ -298,10 +308,7 @@ function initializeGallery() {
     button.addEventListener("click", () => {
       const key = button.dataset.filter;
       for (const option of filters) option.setAttribute("aria-pressed", String(option === button));
-      visible = photos.filter(
-        (link) => key === "all" || link.closest("figure").dataset.kind === key,
-      );
-      for (const link of photos) link.closest("figure").hidden = !visible.includes(link);
+      applyFilter(key);
     });
   }
   for (const link of photos) {
