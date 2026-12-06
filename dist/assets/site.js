@@ -326,22 +326,3 @@ function initializeGallery() {
 
 if (document.querySelector("#dish-search")) initializeMenu();
 if (document.querySelector("#lightbox")) initializeGallery();
-
-function initializeHomepagePhotos() {
-  const sceneNames = ["Grilled meat & rice", "Beef phở & fresh herbs", "Inside Phở Real"];
-  const scenes = Array.from(document.querySelectorAll(".dining-backdrops img"));
-  const buttons = Array.from(document.querySelectorAll("[data-scene]"));
-  const caption = document.querySelector(".scene-caption");
-  document.querySelector(".hero-controls").hidden = false;
-  for (const button of buttons) {
-    button.addEventListener("click", () => {
-      const selected = Number(button.dataset.scene);
-      scenes.forEach((image, index) => image.classList.toggle("shown", index === selected));
-      buttons.forEach((option, index) =>
-        option.setAttribute("aria-pressed", String(index === selected)),
-      );
-      caption.textContent = sceneNames[selected];
-    });
-  }
-}
-if (document.querySelector(".dining-hero")) initializeHomepagePhotos();
