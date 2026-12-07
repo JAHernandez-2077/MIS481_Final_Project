@@ -190,3 +190,57 @@ h3 { font-size: 1.45rem; }
   .gallery-photo-wide { grid-column: 1 / -1; }
   .contact-layout { padding-top: 4rem; }
 }
+/* About Page - Tradition Section */
+
+.tradition-section .values-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.tradition-section .value-card {
+    text-align: center;
+    padding: 1.5rem;
+}
+
+/* Mobile responsive layout */
+
+@media (max-width: 768px) {
+    .tradition-section .values-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* About Page - Menu Preview Section */
+
+.menu-preview {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 4rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 5rem 2rem;
+}
+
+.menu-preview-content p {
+  margin-bottom: 1.5rem;
+}
+
+.menu-preview-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Mobile responsive layout */
+
+@media (max-width: 768px) {
+  .menu-preview {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    padding: 3rem 1.5rem;
+  }
+}
