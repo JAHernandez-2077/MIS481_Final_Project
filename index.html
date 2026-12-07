@@ -1,88 +1,246 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Discover Vietnamese comfort food at Pho Real in Lemon Grove, California. Explore the menu, story, gallery, and visit information.">
-  <title>Pho Real | Vietnamese comfort food</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
-</head>
-<body>
-  <header class="site-header">
-    <a class="brand" href="index.html" aria-label="Pho Real home">
-      <img src="images/logo-icon.png" alt="">
-      <span>Pho <strong>Real</strong></span>
-    </a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
-      <span class="sr-only">Open navigation</span><span></span><span></span><span></span>
-    </button>
-    <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
-      <a href="index.html" aria-current="page">Home</a>
-      <a href="about.html">About</a>
-      <a href="menu.html">Menu</a>
-      <a href="gallery.html">Gallery</a>
-      <a href="contact.html">Contact</a>
-      <a class="button button-small" href="https://order.tastyfuture.com/menu?store=29575595250818" target="_blank" rel="noopener noreferrer">Order Online</a>
-    </nav>
-  </header>
-  <main>
-    <section class="home-hero">
-      <div class="hero-shade"></div>
-      <div class="hero-content">
-        <p class="eyebrow">Vietnamese favorites in Lemon Grove</p>
-        <h1>A little comfort<br>in every bowl.</h1>
-        <p>Find your new favorite pho, fresh rolls, and more at Pho Real.</p>
-        <div class="hero-actions">
-          <a class="button" href="menu.html">Explore the menu</a>
-          <a class="button button-outline" href="https://order.tastyfuture.com/menu?store=29575595250818" target="_blank" rel="noopener noreferrer">Order Online</a>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#23211a" />
+    <meta
+      name="description"
+      content="Explore Vietnamese food at Phở Real on Federal Boulevard in Lemon Grove, from beef phở to rice plates and boba."
+    />
+    <title>Phở Real | Vietnamese Cuisine &amp; Venue in Lemon Grove</title>
+    <link rel="icon" href="assets/logo.webp" />
+    <link rel="stylesheet" href="assets/fonts.css" />
+    <link rel="stylesheet" href="assets/site.css" />
+    <script src="assets/site.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <div class="nav-wrap">
+        <a class="brand" href="index.html" aria-label="Phở Real restaurant home"
+          ><img
+            src="assets/logo.webp"
+            width="334"
+            height="273"
+            alt="Phở Real Vietnamese Cuisine &amp; Venue"
+        /></a>
+        <nav id="primary-nav" aria-label="Main navigation">
+          <a href="index.html" aria-current="page">Home</a><a href="menu.html">Menu</a
+          ><a href="gallery.html">Gallery</a><a href="visit.html">Visit & About</a>
+        </nav>
+        <div class="nav-tools">
+          <a class="order-link" href="menu.html?order=1"
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              class="icon"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.65"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M5 8h14l1 13H4L5 8Z" />
+              <path d="M9 9V6a3 3 0 0 1 6 0v3" /></svg
+            ><span>Order Online</span></a
+          ><button
+            type="button"
+            hidden
+            class="nav-toggle"
+            aria-label="Open navigation"
+            aria-controls="primary-nav"
+            aria-expanded="false"
+          >
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              class="icon"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.65"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M3 6h18M3 12h18M3 18h18" />
+            </svg>
+          </button>
         </div>
       </div>
-      <a class="scroll-cue" href="#welcome">Discover Pho Real <span aria-hidden="true">↓</span></a>
-    </section>
-    <section class="section welcome-section" id="welcome">
-      <div class="welcome-copy">
-        <p class="eyebrow">Welcome to Pho Real</p>
-        <h2>Vietnamese comfort,<br>made for sharing.</h2>
-        <p>From a warming bowl of phở to crisp, fresh spring rolls, there’s something for every craving. Come by for a relaxed meal with family and friends.</p>
-        <a class="text-link" href="about.html">Get to know us <span aria-hidden="true">→</span></a>
+    </header>
+    <main id="main">
+      <section class="dining-hero" aria-labelledby="restaurant-name">
+        <div class="dining-backdrops" aria-hidden="true">
+          <img
+            src="assets/dining-room.webp"
+            width="640"
+            height="480"
+            alt=""
+            class="shown"
+            fetchpriority="high"
+          />
+        </div>
+        <div class="dining-title">
+          <p class="location-label">
+            <span aria-hidden="true"></span>Lemon Grove, California<span aria-hidden="true"></span>
+          </p>
+          <h1 id="restaurant-name">Phở <em>Real</em></h1>
+          <p class="dining-subtitle">Vietnamese Cuisine &amp; Venue</p>
+          <a class="btn order-center" href="menu.html?order=1"
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              class="icon"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.65"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M5 8h14l1 13H4L5 8Z" />
+              <path d="M9 9V6a3 3 0 0 1 6 0v3" /></svg
+            >Order Online</a
+          >
+          <a class="view-menu" href="menu.html">View the menu</a>
+        </div>
+      </section>
+      <div class="info-strip">
+        <div class="wrap info-grid">
+          <a href="visit.html"
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              class="icon"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.65"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z" />
+              <circle cx="12" cy="10" r="2.4" /></svg
+            ><span><small>Find us</small><strong>6966 Federal Blvd, Lemon Grove</strong></span></a
+          ><a href="visit.html#hours"
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              class="icon"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.65"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="12" cy="12" r="9" />
+              <path d="M12 6v6l4 2" /></svg
+            ><span><small>Opening hours</small><strong>Daily, 9 am – 9 pm</strong></span></a
+          ><a href="menu.html"
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              class="icon"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.65"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M2 12h20a10 10 0 0 1-20 0Z" />
+              <path d="M8 22h8M9 7l10-6M12 8l9-4M3 9h8" /></svg
+            ><span
+              ><small>From the kitchen</small><strong>Phở, rice &amp; noodle plates</strong></span
+            ></a
+          >
+        </div>
       </div>
-      <a class="welcome-image" href="gallery.html" aria-label="See the Pho Real gallery">
-        <img src="images/gallery-0.jpg" alt="A Pho Real dining and food photograph">
-      </a>
-    </section>
-    <section class="section favorites-section">
-      <div class="section-heading">
-        <p class="eyebrow">Made to be savored</p>
-        <h2>Something delicious awaits</h2>
-        <p>Start with a favorite, then find something new.</p>
+      <section class="section wrap">
+        <div class="section-top">
+          <div>
+            <p class="eyebrow"><i aria-hidden="true"></i>Explore our menu</p>
+            <h2>From our <em>kitchen</em></h2>
+          </div>
+          <a class="text-link" href="menu.html">View full menu</a>
+        </div>
+        <div class="features">
+          <a class="feature" href="menu.html?category=pho"
+            ><img
+              src="assets/gallery-beef-pho.png"
+              alt="A bowl of beef phở with herbs, bean sprouts, lime, and jalapeño."
+              width="1020"
+              height="1020"
+              class=""
+              loading="lazy"
+            />
+            <div>
+              <h3>Beef Phở</h3>
+              <p>A bowl of beef phở with herbs, bean sprouts, lime, and jalapeño.</p>
+            </div></a
+          ><a class="feature" href="menu.html?category=rice-plates"
+            ><img
+              src="assets/gallery-grilled-rice-plate.png"
+              alt="Grilled pork served with rice, pickled vegetables, and dipping sauce."
+              width="1020"
+              height="1020"
+              class=""
+              loading="lazy"
+            />
+            <div>
+              <h3>Rice Plate</h3>
+              <p>Grilled pork served with rice, pickled vegetables, and dipping sauce.</p>
+            </div></a
+          ><a class="feature" href="menu.html?category=drinks"
+            ><img
+              src="assets/gallery-matcha.png"
+              alt="A layered green and purple matcha drink in a Phở Real cup, garnished with a heart-shaped pick."
+              width="1020"
+              height="1020"
+              class=""
+              loading="lazy"
+            />
+            <div>
+              <h3>Matcha</h3>
+              <p>A layered Ube Matcha Cloud Drink with vibrant matcha and creamy ube.</p>
+            </div></a
+          >
+        </div>
+      </section>
+      <section class="split-story wrap">
+        <img
+          src="assets/dining-room.webp"
+          alt="Dining tables, potted greenery, and pendant lights inside Pho Real."
+          width="640"
+          height="480"
+          class=""
+          loading="lazy"
+        />
+        <div>
+          <p class="eyebrow"><i aria-hidden="true"></i>Our restaurant</p>
+          <h2>At the <em>table</em></h2>
+          <p>
+            Come in for a bowl on Federal Boulevard. Alongside the phở, the menu runs from grilled
+            pork bánh mì to vermicelli with egg rolls and fresh herbs.
+          </p>
+          <a class="btn green" href="visit.html">Visit &amp; About</a>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap footer-inner">
+        <div>
+          <span class="footname">Phở Real</span>
+          <p>Vietnamese Cuisine &amp; Venue<br />Lemon Grove, California</p>
+        </div>
+        <nav aria-label="Footer navigation">
+          <a href="index.html" aria-current="page">Home</a><a href="menu.html">Menu</a
+          ><a href="gallery.html">Gallery</a><a href="visit.html">Visit & About</a>
+        </nav>
+        <div>
+          <a href="tel:+16194677000">(619) 467-7000</a>
+          <p>6966 Federal Blvd<br />Lemon Grove, CA 91945</p>
+          <a class="project-credit" href="project.html">Project overview</a>
+          <p class="project-note">For educational purposes only.<br />MIS 481 Project 2.</p>
+        </div>
       </div>
-      <div class="feature-grid">
-        <article class="feature-card">
-          <img src="images/gallery-1.jpg" alt="A freshly prepared Vietnamese dish">
-          <div><p class="eyebrow">Comfort classic</p><h3>Phở Noodle Soup</h3><a class="text-link" href="menu.html#pho">Browse phở <span aria-hidden="true">→</span></a></div>
-        </article>
-        <article class="feature-card">
-          <img src="images/gallery-2.jpeg" alt="A colorful meal served at Pho Real">
-          <div><p class="eyebrow">Fresh &amp; flavorful</p><h3>Spring Rolls</h3><a class="text-link" href="menu.html#appetizers">Browse appetizers <span aria-hidden="true">→</span></a></div>
-        </article>
-        <article class="feature-card">
-          <img src="images/gallery-3.jpg" alt="A Pho Real restaurant favorite">
-          <div><p class="eyebrow">Your next favorite</p><h3>Rice Plates &amp; More</h3><a class="text-link" href="menu.html#rice-plates">Browse the menu <span aria-hidden="true">→</span></a></div>
-        </article>
-      </div>
-      <div class="center-action"><a class="button button-dark" href="menu.html">View the full menu</a></div>
-    </section>
-    <section class="visit-banner">
-      <div><p class="eyebrow">Drop by and say hello</p><h2>Good food, good company.</h2></div>
-      <a class="button" href="contact.html">Plan your visit</a>
-    </section>
-  </main>
-  <footer class="site-footer">
-    <a class="footer-brand" href="index.html">Pho <strong>Real</strong></a>
-    <p>6966 Federal Blvd, Lemon Grove, CA 91945</p>
-    <nav aria-label="Footer navigation"><a href="about.html">About</a><a href="menu.html">Menu</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></nav>
-    <p class="disclaimer">Academic redesign concept for MIS 481. This student project is not affiliated with or endorsed by Pho Real.</p>
-  </footer>
-</body>
+    </footer>
+  </body>
 </html>

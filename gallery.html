@@ -1,40 +1,419 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Explore Pho Real's food and restaurant photo gallery.">
-  <title>Gallery | Pho Real</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
-</head>
-<body>
-  <header class="site-header">
-    <a class="brand" href="index.html" aria-label="Pho Real home"><img src="images/logo-icon.png" alt=""><span>Pho <strong>Real</strong></span></a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="sr-only">Open navigation</span><span></span><span></span><span></span></button>
-    <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
-      <a href="index.html">Home</a><a href="about.html">About</a><a href="menu.html">Menu</a><a href="gallery.html" aria-current="page">Gallery</a><a href="contact.html">Contact</a>
-      <a class="button button-small" href="https://order.tastyfuture.com/menu?store=29575595250818" target="_blank" rel="noopener noreferrer">Order Online</a>
-    </nav>
-  </header>
-  <main>
-    <section class="page-hero gallery-hero"><div class="page-hero-content"><p class="eyebrow">A taste of Pho Real</p><h1>Take a closer look.</h1><p>Good food deserves a moment in the spotlight.</p></div></section>
-    <section class="section gallery-section">
-      <div class="section-heading"><p class="eyebrow">From our table to yours</p><h2>Gallery</h2><p>Select a photo to see it up close.</p></div>
-      <div class="gallery-grid">
-        <button class="gallery-photo gallery-photo-tall" type="button" data-full-image="images/gallery-0.jpg" aria-label="Enlarge gallery photo 1"><img src="images/gallery-0.jpg" alt="Pho Real dining and food photo"></button>
-        <button class="gallery-photo" type="button" data-full-image="images/gallery-1.jpg" aria-label="Enlarge gallery photo 2"><img src="images/gallery-1.jpg" alt="Pho Real dish photo"></button>
-        <button class="gallery-photo" type="button" data-full-image="images/gallery-2.jpeg" aria-label="Enlarge gallery photo 3"><img src="images/gallery-2.jpeg" alt="Pho Real meal photo"></button>
-        <button class="gallery-photo gallery-photo-wide" type="button" data-full-image="images/gallery-3.jpg" aria-label="Enlarge gallery photo 4"><img src="images/gallery-3.jpg" alt="Pho Real restaurant favorite"></button>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#23211a" />
+    <meta
+      name="description"
+      content="Browse photos of Phở Real’s food, drinks, restaurant frontage and dining room."
+    />
+    <title>Photo gallery | Phở Real</title>
+    <link rel="icon" href="assets/logo.webp" />
+    <link rel="stylesheet" href="assets/fonts.css" />
+    <link rel="stylesheet" href="assets/site.css" />
+    <script src="assets/site.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <div class="nav-wrap">
+        <a class="brand" href="index.html" aria-label="Phở Real restaurant home"
+          ><img
+            src="assets/logo.webp"
+            width="334"
+            height="273"
+            alt="Phở Real Vietnamese Cuisine &amp; Venue"
+        /></a>
+        <nav id="primary-nav" aria-label="Main navigation">
+          <a href="index.html">Home</a><a href="menu.html">Menu</a
+          ><a href="gallery.html" aria-current="page">Gallery</a
+          ><a href="visit.html">Visit & About</a>
+        </nav>
+        <div class="nav-tools">
+          <a class="order-link" href="menu.html?order=1"
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              class="icon"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.65"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M5 8h14l1 13H4L5 8Z" />
+              <path d="M9 9V6a3 3 0 0 1 6 0v3" /></svg
+            ><span>Order Online</span></a
+          ><button
+            type="button"
+            hidden
+            class="nav-toggle"
+            aria-label="Open navigation"
+            aria-controls="primary-nav"
+            aria-expanded="false"
+          >
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              class="icon"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.65"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M3 6h18M3 12h18M3 18h18" />
+            </svg>
+          </button>
+        </div>
       </div>
-      <dialog class="lightbox" aria-label="Enlarged gallery photo"><button class="lightbox-close" type="button" aria-label="Close photo">×</button><img src="images/gallery-0.jpg" alt="Pho Real gallery photo"></dialog>
-    </section>
-    <section class="visit-banner"><div><p class="eyebrow">Hungry yet?</p><h2>Find your next favorite.</h2></div><a class="button" href="menu.html">Explore the menu</a></section>
-  </main>
-  <footer class="site-footer">
-    <a class="footer-brand" href="index.html">Pho <strong>Real</strong></a><p>6966 Federal Blvd, Lemon Grove, CA 91945</p>
-    <nav aria-label="Footer navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="menu.html">Menu</a><a href="contact.html">Contact</a></nav>
-    <p class="disclaimer">Academic redesign concept for MIS 481. This student project is not affiliated with or endorsed by Pho Real.</p>
-  </footer>
-</body>
+    </header>
+    <main id="main">
+      <section class="inner-hero">
+        <div class="wrap">
+          <p class="eyebrow"><i aria-hidden="true"></i>Food & space</p>
+          <h1>Photo <em>gallery</em></h1>
+          <p>
+            Explore Phở Real favorites, from sizzling noodle bowls to cool drinks. Select a photo
+            for a closer look.
+          </p>
+        </div>
+      </section>
+      <section class="wrap section gallery-section">
+        <div class="filter-row" hidden role="group" aria-label="Filter photos">
+          <button class="filter" type="button" data-filter="all" aria-pressed="true">
+            All photos</button
+          ><button class="filter" type="button" data-filter="food" aria-pressed="false">Food</button
+          ><button class="filter" type="button" data-filter="drinks" aria-pressed="false">
+            Drinks</button
+        </div>
+        <div class="gallery-grid">
+          <figure data-kind="food">
+            <a class="gallery-photo" href="assets/gallery-shrimp-summer-rolls.png" data-title="Spring Rolls"
+              ><img
+                src="assets/gallery-shrimp-summer-rolls.png"
+                alt="Shrimp summer rolls with lettuce, herbs, and peanut dipping sauce on a black plate."
+                width="1020"
+                height="1020"
+                class=""
+                loading="lazy" /><span
+                ><svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  class="icon"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.65"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <circle cx="10" cy="10" r="6.5" />
+                  <path d="m15 15 6 6M7 10h6M10 7v6" /></svg></span
+            ></a>
+            <figcaption>
+              <small>The kitchen</small>
+              <h2>Spring Rolls</h2>
+            </figcaption>
+          </figure>
+          <figure data-kind="food">
+            <a class="gallery-photo" href="assets/gallery-beef-pho.png" data-title="Beef Phở"
+              ><img
+                src="assets/gallery-beef-pho.png"
+                alt="A bowl of beef phở with herbs, bean sprouts, lime, and jalapeño."
+                width="1020"
+                height="1020"
+                class=""
+                loading="lazy" /><span
+                ><svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  class="icon"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.65"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <circle cx="10" cy="10" r="6.5" />
+                  <path d="m15 15 6 6M7 10h6M10 7v6" /></svg></span
+            ></a>
+            <figcaption>
+              <small>The kitchen</small>
+              <h2>Beef Phở</h2>
+            </figcaption>
+          </figure>
+          <figure data-kind="food">
+            <a
+              class="gallery-photo"
+              href="assets/gallery-egg-rolls.png"
+              data-title="Egg Roll"
+              ><img
+                src="assets/gallery-egg-rolls.png"
+                alt="Golden Vietnamese egg rolls with lettuce, pickled vegetables, and dipping sauce."
+                width="1020"
+                height="1020"
+                class=""
+                loading="lazy" /><span
+                ><svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  class="icon"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.65"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <circle cx="10" cy="10" r="6.5" />
+                  <path d="m15 15 6 6M7 10h6M10 7v6" /></svg></span
+            ></a>
+            <figcaption>
+              <small>The kitchen</small>
+              <h2>Egg Roll</h2>
+            </figcaption>
+          </figure>
+          <figure data-kind="food">
+            <a class="gallery-photo" href="assets/gallery-grilled-rice-plate.png" data-title="Rice Plate"
+              ><img
+                src="assets/gallery-grilled-rice-plate.png"
+                alt="Grilled pork served with rice, pickled vegetables, and dipping sauce."
+                width="1020"
+                height="1020"
+                class=""
+                loading="lazy" /><span
+                ><svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  class="icon"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.65"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <circle cx="10" cy="10" r="6.5" />
+                  <path d="m15 15 6 6M7 10h6M10 7v6" /></svg></span
+            ></a>
+            <figcaption>
+              <small>The kitchen</small>
+              <h2>Rice Plate</h2>
+            </figcaption>
+          </figure>
+          <figure data-kind="food">
+            <a
+              class="gallery-photo"
+              href="assets/gallery-grilled-pork-vermicelli.png"
+              data-title="Vermicelli"
+              ><img
+                src="assets/gallery-grilled-pork-vermicelli.png"
+                alt="Grilled pork vermicelli bowl with herbs, noodles, carrots, and lime."
+                width="1020"
+                height="1020"
+                class=""
+                loading="lazy" /><span
+                ><svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  class="icon"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.65"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <circle cx="10" cy="10" r="6.5" />
+                  <path d="m15 15 6 6M7 10h6M10 7v6" /></svg></span
+            ></a>
+            <figcaption>
+              <small>The kitchen</small>
+              <h2>Vermicelli</h2>
+            </figcaption>
+          </figure>
+          <figure data-kind="food">
+            <a
+              class="gallery-photo"
+              href="assets/gallery-stir-fried-noodles.png"
+              data-title="Stir-Fried Egg Noodles"
+              ><img
+                src="assets/gallery-stir-fried-noodles.png"
+                alt="Stir-fried egg noodles with shrimp and vegetables on a black plate."
+                width="1020"
+                height="1020"
+                class=""
+                loading="lazy" /><span
+                ><svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  class="icon"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.65"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <circle cx="10" cy="10" r="6.5" />
+                  <path d="m15 15 6 6M7 10h6M10 7v6" /></svg></span
+            ></a>
+            <figcaption>
+              <small>The kitchen</small>
+              <h2>Stir-Fried Egg Noodles</h2>
+            </figcaption>
+          </figure>
+          <figure data-kind="drinks" data-hide-from-all>
+            <a class="gallery-photo" href="assets/gallery-matcha.png" data-title="Matcha"
+              ><img
+                src="assets/gallery-matcha.png"
+                alt="A layered green and purple matcha drink in a Phở Real cup, garnished with a heart-shaped pick."
+                width="1020"
+                height="1020"
+                class=""
+                loading="lazy" /><span
+                ><svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  class="icon"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.65"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <circle cx="10" cy="10" r="6.5" />
+                  <path d="m15 15 6 6M7 10h6M10 7v6" /></svg></span
+            ></a>
+            <figcaption>
+              <small>The kitchen</small>
+              <h2>Matcha</h2>
+            </figcaption>
+          </figure>
+          <figure data-kind="drinks">
+            <a class="gallery-photo" href="assets/gallery-mango-smoothie.png" data-title="Smoothie"
+              ><img
+                src="assets/gallery-mango-smoothie.png"
+                alt="Mango smoothie topped with fresh mango, served with mango pieces."
+                width="1020"
+                height="1020"
+                class=""
+                loading="lazy" /><span
+                ><svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  class="icon"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.65"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <circle cx="10" cy="10" r="6.5" />
+                  <path d="m15 15 6 6M7 10h6M10 7v6" /></svg></span
+            ></a>
+            <figcaption>
+              <small>Drinks</small>
+              <h2>Smoothie</h2>
+            </figcaption>
+          </figure>
+          <figure data-kind="food">
+            <a class="gallery-photo" href="assets/gallery-banh-mi.png" data-title="Banh Mi"
+              ><img
+                src="assets/gallery-banh-mi.png"
+                alt="Vietnamese bánh mì with grilled meat, pickled vegetables, cilantro, and chili."
+                width="1020"
+                height="1020"
+                class=""
+                loading="lazy" /><span
+                ><svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  class="icon"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.65"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <circle cx="10" cy="10" r="6.5" />
+                  <path d="m15 15 6 6M7 10h6M10 7v6" /></svg></span
+            ></a>
+            <figcaption>
+              <small>The kitchen</small>
+              <h2>Banh Mi</h2>
+            </figcaption>
+          </figure>
+          <figure data-kind="drinks">
+            <a
+              class="gallery-photo"
+              href="assets/gallery-vietnamese-iced-coffee.png"
+              data-title="Vietnamese Iced Coffee"
+              ><img
+                src="assets/gallery-vietnamese-iced-coffee.png"
+                alt="Vietnamese iced coffee in a Phở Real cup, with coffee beans and herbs."
+                width="1020"
+                height="1020"
+                loading="lazy" /><span
+                ><svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  class="icon"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.65"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <circle cx="10" cy="10" r="6.5" />
+                  <path d="m15 15 6 6M7 10h6M10 7v6" /></svg></span
+            ></a>
+            <figcaption>
+              <small>Drinks</small>
+              <h2>Vietnamese Iced Coffee</h2>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+      <dialog id="lightbox" aria-labelledby="light-caption">
+        <div class="light-inner">
+          <button class="icon-btn close-dialog" type="button" aria-label="Close photo">
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              class="icon"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.65"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m5 5 14 14M19 5 5 19" />
+            </svg></button
+          ><img id="big-photo" alt="" />
+          <div class="light-bottom">
+            <button type="button" id="previous">Previous</button>
+            <p id="light-caption" aria-live="polite"></p>
+            <button type="button" id="next">Next</button>
+          </div>
+        </div>
+      </dialog>
+    </main>
+    <footer>
+      <div class="wrap footer-inner">
+        <div>
+          <span class="footname">Phở Real</span>
+          <p>Vietnamese Cuisine &amp; Venue<br />Lemon Grove, California</p>
+        </div>
+        <nav aria-label="Footer navigation">
+          <a href="index.html">Home</a><a href="menu.html">Menu</a
+          ><a href="gallery.html" aria-current="page">Gallery</a
+          ><a href="visit.html">Visit & About</a>
+        </nav>
+        <div>
+          <a href="tel:+16194677000">(619) 467-7000</a>
+          <p>6966 Federal Blvd<br />Lemon Grove, CA 91945</p>
+          <a class="project-credit" href="project.html">Project overview</a>
+          <p class="project-note">For educational purposes only.<br />MIS 481 Project 2.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
 </html>
