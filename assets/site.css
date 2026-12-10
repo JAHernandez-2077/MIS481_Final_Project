@@ -1266,6 +1266,18 @@ h2 em {
   font-size: 0.78rem;
   line-height: 1.4;
 }
+.project-team {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  padding-block: 1rem 2.7rem;
+  border-top: 1px solid rgba(232, 236, 223, 0.2);
+  color: #c3cabe;
+  font-size: 0.78rem;
+}
+.project-team > * {
+  white-space: nowrap;
+}
 .dining-hero {
   isolation: isolate;
   overflow: hidden;
